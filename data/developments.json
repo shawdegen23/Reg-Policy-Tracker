@@ -1,5 +1,37 @@
 [
   {
+    "source": "CPUC R.20-05-012",
+    "agency": "CPUC",
+    "docket": "R.20-05-012",
+    "type": "Filing",
+    "headline": "for intervenor compensation for contribution to D25-12-003",
+    "filedBy": "Small Business Utility Advocates",
+    "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631508767",
+    "date": "2026-11-23",
+    "topic": "DER / Rates",
+    "dataType": "Qualitative",
+    "relevance": "Medium",
+    "impact": "DER / Rates filing from CPUC. Flagged medium client relevance; confirm against the docket and add Director-facing framing.",
+    "aiEnriched": false,
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "source": "CPUC R.25-06-019",
+    "agency": "CPUC",
+    "docket": "R.25-06-019",
+    "type": "Filing",
+    "headline": "Supplement; to the Notice of Intent to Claim Intervenor Compensation [corrected version]",
+    "filedBy": "Small Business Utility Advcocates",
+    "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631616326",
+    "date": "2026-11-23",
+    "topic": "Resource Adequacy / Planning",
+    "dataType": "Qualitative",
+    "relevance": "Medium",
+    "impact": "Resource Adequacy / Planning filing from CPUC. Flagged medium client relevance; confirm against the docket and add Director-facing framing.",
+    "aiEnriched": false,
+    "firstSeen": "2026-11-24"
+  },
+  {
     "source": "CPUC R.25-04-010",
     "agency": "CPUC",
     "docket": "R.25-04-010",

@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-24T01:29:52.515Z",
+  "ranAt": "2026-11-24T23:23:57.418Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -436,6 +436,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2005012#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2005012#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2005012#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631508767",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620598659",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=617666029",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=617423890",
@@ -445,10 +446,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=611970655",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=610354199",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=610353765",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=607089153",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=606259890"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=607089153"
           ],
           "sampleRows": [
+            {
+              "type": "REQUEST",
+              "cells": [
+                "November 23, 2026",
+                "REQUEST",
+                "Small Business Utility Advocates",
+                "for intervenor compensation for contribution to D25-12-003"
+              ]
+            },
             {
               "type": "DECISION",
               "cells": [
@@ -484,15 +493,6 @@
                 "COM/DOUGLAS/CPUC",
                 "Proposed Decision Closing Rulemaking 20-05-012.Opening comments, which shall not"
               ]
-            },
-            {
-              "type": "EXPARTE",
-              "cells": [
-                "August 03, 2026",
-                "EXPARTE",
-                "CMMR/JOHN_REYNOLDS/CPUC",
-                "DECISIONMAKER NOTICE OF EXPARTE COMMUNICATION."
-              ]
             }
           ],
           "docLinks": 100
@@ -519,6 +519,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631616326",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630733286",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630798116",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630922882",
@@ -528,10 +529,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629331607",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=627962702",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=626716698",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=627962682",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=627949146"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=627962682"
           ],
           "sampleRows": [
+            {
+              "type": "NOTICE",
+              "cells": [
+                "November 23, 2026",
+                "NOTICE",
+                "Small Business Utility Advcocates",
+                "Supplement; to the Notice of Intent to Claim Intervenor Compensation [corrected "
+              ]
+            },
             {
               "type": "REQUEST",
               "cells": [
@@ -566,15 +575,6 @@
                 "EXPARTE",
                 "Environmental Defense Fund",
                 "Environmental Defense Fund Three-Day Advanced Notice of Ex Parte Meeting"
-              ]
-            },
-            {
-              "type": "RULING",
-              "cells": [
-                "November 06, 2026",
-                "RULING",
-                "ALJ/ RIZZO/ CPUC",
-                "E-mail Ruling Modifying Comment Schedule for the Bundled Procurement Plans"
               ]
             }
           ],

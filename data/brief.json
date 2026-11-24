@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-11-24T01:31:19.892Z",
+  "generatedAt": "2026-11-24T23:25:58.047Z",
   "totals": {
-    "developments": 323,
+    "developments": 325,
     "high": 85,
     "quantitative": 20,
     "topics": 6
   },
   "topicCounts": {
+    "DER / Rates": 33,
+    "Resource Adequacy / Planning": 190,
     "Energy Efficiency": 29,
     "Building Decarbonization": 43,
-    "Resource Adequacy / Planning": 189,
-    "DER / Rates": 32,
     "Demand Flexibility": 16,
     "General / Cross-cutting": 14
   },
   "proceedingCounts": {
+    "R.20-05-012": 19,
+    "R.25-06-019": 179,
     "R.25-04-010": 29,
     "R.19-01-011": 42,
-    "R.25-06-019": 178,
     "R.20-08-020": 13,
     "R.22-07-005": 16,
-    "R.20-05-012": 18,
     "R.23-10-011": 11
   },
   "highRelevance": [
@@ -486,5 +486,5 @@
       "similar": 0
     }
   ],
-  "narrative": "Recent CPUC activity includes significant developments in energy efficiency and building decarbonization.\n\nIn the Energy Efficiency proceeding (R.25-04-0"
+  "narrative": "Recent CPUC developments include significant activity in Energy Efficiency, Building Decarbonization, and Demand Flexibility.\n\nIn the Energy Efficiency proceeding (R"
 }
