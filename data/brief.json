@@ -1,29 +1,80 @@
 {
-  "generatedAt": "2026-11-24T23:25:58.047Z",
+  "generatedAt": "2026-11-25T22:59:47.951Z",
   "totals": {
-    "developments": 325,
-    "high": 85,
+    "developments": 329,
+    "high": 89,
     "quantitative": 20,
     "topics": 6
   },
   "topicCounts": {
+    "Building Decarbonization": 47,
     "DER / Rates": 33,
     "Resource Adequacy / Planning": 190,
     "Energy Efficiency": 29,
-    "Building Decarbonization": 43,
     "Demand Flexibility": 16,
     "General / Cross-cutting": 14
   },
   "proceedingCounts": {
+    "R.19-01-011": 46,
     "R.20-05-012": 19,
     "R.25-06-019": 179,
     "R.25-04-010": 29,
-    "R.19-01-011": 42,
     "R.20-08-020": 13,
     "R.22-07-005": 16,
     "R.23-10-011": 11
   },
   "highRelevance": [
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "Reply Comments on Proposed Decision",
+      "filedBy": "San Diego Gas & Electric Company",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547572",
+      "date": "2026-11-24",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
+      "firstSeen": "2026-11-25",
+      "similar": 1
+    },
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "Pacific Gas and Electric Company's Reply Comments on Commissioner Houck's Proposed Decision Addressing Electric Line Extension Subsidies on Tribal Lands",
+      "filedBy": "PACIFIC GAS AND ELECTRIC COMPANY",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631591806",
+      "date": "2026-11-24",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
+      "firstSeen": "2026-11-25",
+      "similar": 0
+    },
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "Reply Comments of Southern California Edison Company on Assigned Commissioner's Proposed Decision Addressing Electric Line Extension Subsidies on Tribal Lands",
+      "filedBy": "Southern California Edison Company",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547569",
+      "date": "2026-11-24",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
+      "firstSeen": "2026-11-25",
+      "similar": 0
+    },
     {
       "source": "CPUC R.25-04-010",
       "agency": "CPUC",
@@ -226,57 +277,6 @@
       "impact": "Energy Efficiency ruling from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
       "aiEnriched": false,
       "firstSeen": "2026-09-26",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.19-01-011",
-      "agency": "CPUC",
-      "docket": "R.19-01-011",
-      "type": "Ruling",
-      "headline": "Assigned Commissioner's Ruling Providing Notice and Opportunity Regarding Tribal Consultation Notes.  No later than 10 days after the issuance of this ruling (10-5-26), parties may file comments responding to the information provided related to the Tribal Consultations that occurred in R.19-01-011.",
-      "filedBy": "CMMR/HOUCK/CPUC",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=619818417",
-      "date": "2026-09-25",
-      "topic": "Building Decarbonization",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Building Decarbonization ruling from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
-      "firstSeen": "2026-09-26",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.19-01-011",
-      "agency": "CPUC",
-      "docket": "R.19-01-011",
-      "type": "Filing",
-      "headline": "Second Supplement to Request for Intervenor Compensation",
-      "filedBy": "California Environmental Justice Alliance",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620565761",
-      "date": "2026-09-25",
-      "topic": "Building Decarbonization",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Building Decarbonization filing from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
-      "firstSeen": "2026-09-29",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.19-01-011",
-      "agency": "CPUC",
-      "docket": "R.19-01-011",
-      "type": "Filing",
-      "headline": "RESPONSE OF LIBERTY UTILITIES (CALPECO ELECTRIC) LLC (U 933-E) TO THE QUESTIONS RAISED IN D.25-06-034.",
-      "filedBy": "LIBERTY UTILITIES (CALPECO ELECTRIC) LLC",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620720758",
-      "date": "2026-09-24",
-      "topic": "Building Decarbonization",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Building Decarbonization filing from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
-      "firstSeen": "2026-09-25",
       "similar": 0
     }
   ],
@@ -486,5 +486,5 @@
       "similar": 0
     }
   ],
-  "narrative": "Recent CPUC developments include significant activity in Energy Efficiency, Building Decarbonization, and Demand Flexibility.\n\nIn the Energy Efficiency proceeding (R"
+  "narrative": "Recent CPUC developments include an Administrative Law Judge's Ruling in the Energy Efficiency proceeding (R.25-04-010) seeking"
 }

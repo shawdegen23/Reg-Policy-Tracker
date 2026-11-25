@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-24T23:23:57.418Z",
+  "ranAt": "2026-11-25T22:57:57.585Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -104,19 +104,55 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547572",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631591806",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631556142",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547569",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630795082",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547491",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630798122",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630948793",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631508704",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630923249",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=627128253",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=622776882",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=619818417",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620565761",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620720758"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=627128253"
           ],
           "sampleRows": [
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "November 24, 2026",
+                "COMMENTS",
+                "San Diego Gas & Electric Company",
+                "Reply Comments on Proposed Decision"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "November 24, 2026",
+                "COMMENTS",
+                "PACIFIC GAS AND ELECTRIC COMPANY",
+                "Pacific Gas and Electric Company's Reply Comments on Commissioner Houck's Propos"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "November 24, 2026",
+                "COMMENTS",
+                "Southern California Tribal Chairmen''s Association (SCTCA)",
+                "Reply Comments on Proposed Decision"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "November 24, 2026",
+                "COMMENTS",
+                "Southern California Edison Company",
+                "Reply Comments of Southern California Edison Company on Assigned Commissioner's "
+              ]
+            },
             {
               "type": "COMMENTS",
               "cells": [
@@ -124,42 +160,6 @@
                 "COMMENTS",
                 "Southern California Edison Company",
                 "Comments Of Southern California Edison Company (U 338-E) on Assigned Commissione"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "November 19, 2026",
-                "COMMENTS",
-                "Sycuan Band of the Kumeyaay Nation",
-                "Opening Comments on Proposed Decision"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "November 19, 2026",
-                "COMMENTS",
-                "Pacific Gas and Electric Company",
-                "Opening Comments on Proposed Decision"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "November 19, 2026",
-                "COMMENTS",
-                "San Diego Gas & Electric Company",
-                "Opening Comments on Proposed Decision"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "November 19, 2026",
-                "COMMENTS",
-                "Small Business Utility Advocates",
-                "Opening Comments on Proposed Decision"
               ]
             }
           ],
