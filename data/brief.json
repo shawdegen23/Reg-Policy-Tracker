@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T22:59:47.951Z",
+  "generatedAt": "2026-11-26T22:51:53.662Z",
   "totals": {
     "developments": 329,
     "high": 89,
@@ -36,8 +36,8 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
+      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "aiEnriched": true,
       "firstSeen": "2026-11-25",
       "similar": 1
     },
@@ -53,8 +53,8 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
+      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "aiEnriched": true,
       "firstSeen": "2026-11-25",
       "similar": 0
     },
@@ -70,8 +70,8 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
+      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "aiEnriched": true,
       "firstSeen": "2026-11-25",
       "similar": 0
     },
@@ -104,8 +104,8 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
+      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "aiEnriched": true,
       "firstSeen": "2026-11-19",
       "similar": 0
     },
@@ -121,8 +121,8 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
+      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "aiEnriched": true,
       "firstSeen": "2026-11-20",
       "similar": 4
     },
@@ -486,5 +486,5 @@
       "similar": 0
     }
   ],
-  "narrative": "Recent CPUC developments include an Administrative Law Judge's Ruling in the Energy Efficiency proceeding (R.25-04-010) seeking"
+  "narrative": "In Energy Efficiency (R.25-04-010), an Administrative Law Judge's Ruling recently sought comments on GoGreen Financing Issues"
 }
