@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T22:51:53.662Z",
+  "generatedAt": "2026-11-27T22:32:02.000Z",
   "totals": {
     "developments": 329,
     "high": 89,
@@ -36,7 +36,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
       "aiEnriched": true,
       "firstSeen": "2026-11-25",
       "similar": 1
@@ -53,7 +53,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
       "aiEnriched": true,
       "firstSeen": "2026-11-25",
       "similar": 0
@@ -70,7 +70,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
       "aiEnriched": true,
       "firstSeen": "2026-11-25",
       "similar": 0
@@ -104,7 +104,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
       "aiEnriched": true,
       "firstSeen": "2026-11-19",
       "similar": 0
@@ -121,7 +121,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Filings influence CPUC policy on electric access subsidies for Tribal communities, impacting equity and infrastructure development in underserved areas.",
+      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
       "aiEnriched": true,
       "firstSeen": "2026-11-20",
       "similar": 4
@@ -486,5 +486,5 @@
       "similar": 0
     }
   ],
-  "narrative": "In Energy Efficiency (R.25-04-010), an Administrative Law Judge's Ruling recently sought comments on GoGreen Financing Issues"
+  "narrative": "In Energy Efficiency (R.25-04-010), an Administrative Law Judge's Ruling on November 20 seeks comments"
 }
