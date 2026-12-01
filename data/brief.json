@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-27T22:32:02.000Z",
+  "generatedAt": "2026-12-01T04:30:35.419Z",
   "totals": {
-    "developments": 329,
-    "high": 89,
+    "developments": 330,
+    "high": 90,
     "quantitative": 20,
     "topics": 6
   },
   "topicCounts": {
-    "Building Decarbonization": 47,
+    "Building Decarbonization": 48,
     "DER / Rates": 33,
     "Resource Adequacy / Planning": 190,
     "Energy Efficiency": 29,
@@ -15,7 +15,7 @@
     "General / Cross-cutting": 14
   },
   "proceedingCounts": {
-    "R.19-01-011": 46,
+    "R.19-01-011": 47,
     "R.20-05-012": 19,
     "R.25-06-019": 179,
     "R.25-04-010": 29,
@@ -36,10 +36,10 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
-      "aiEnriched": true,
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
       "firstSeen": "2026-11-25",
-      "similar": 1
+      "similar": 2
     },
     {
       "source": "CPUC R.19-01-011",
@@ -53,8 +53,8 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
-      "aiEnriched": true,
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
       "firstSeen": "2026-11-25",
       "similar": 0
     },
@@ -70,8 +70,8 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
-      "aiEnriched": true,
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
       "firstSeen": "2026-11-25",
       "similar": 0
     },
@@ -104,8 +104,8 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
-      "aiEnriched": true,
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
       "firstSeen": "2026-11-19",
       "similar": 0
     },
@@ -121,8 +121,8 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
-      "aiEnriched": true,
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
       "firstSeen": "2026-11-20",
       "similar": 4
     },
@@ -486,5 +486,5 @@
       "similar": 0
     }
   ],
-  "narrative": "In Energy Efficiency (R.25-04-010), an Administrative Law Judge's Ruling on November 20 seeks comments"
+  "narrative": "Recent CPUC developments include significant activity in the Energy Efficiency (R.25-04-010) and Building Decarbonization (R"
 }

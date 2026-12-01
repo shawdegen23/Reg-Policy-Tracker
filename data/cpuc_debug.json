@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-27T22:30:36.285Z",
+  "ranAt": "2026-12-01T04:28:38.545Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -107,14 +107,14 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547572",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631591806",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631556142",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592741",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547569",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630795082",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547491",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630798122",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630948793",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631508704",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630923249",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=627128253"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630923249"
           ],
           "sampleRows": [
             {
@@ -149,17 +149,17 @@
               "cells": [
                 "November 24, 2026",
                 "COMMENTS",
-                "Southern California Edison Company",
-                "Reply Comments of Southern California Edison Company on Assigned Commissioner's "
+                "Small Business Utility Advocates",
+                "Reply Comments on Proposed Decision"
               ]
             },
             {
               "type": "COMMENTS",
               "cells": [
-                "November 19, 2026",
+                "November 24, 2026",
                 "COMMENTS",
                 "Southern California Edison Company",
-                "Comments Of Southern California Edison Company (U 338-E) on Assigned Commissione"
+                "Reply Comments of Southern California Edison Company on Assigned Commissioner's "
               ]
             }
           ],
