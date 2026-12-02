@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-01T04:28:38.545Z",
+  "ranAt": "2026-12-02T12:16:37.544Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -21,6 +21,8 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886277",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632188650",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330973",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=621929429",
@@ -29,11 +31,27 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620549635",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=617559078",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=616587986",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=616587427",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=611617982",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=611619415"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=616587427"
           ],
           "sampleRows": [
+            {
+              "type": "RULING",
+              "cells": [
+                "December 01, 2026",
+                "RULING",
+                "ALJ/KAO/CPUC",
+                "E-Mail Ruling Granting Motion for Party Status of U.S. Green Building Council Ca"
+              ]
+            },
+            {
+              "type": "MOTION",
+              "cells": [
+                "November 30, 2026",
+                "MOTION",
+                "U.S. Green Building Council California",
+                "Motion for Party Status of US Green Building Council California"
+              ]
+            },
             {
               "type": "RULING",
               "cells": [
@@ -59,24 +77,6 @@
                 "COMPLIANCE  FILING",
                 "Southern California Edison Company",
                 "COMPLIANCE FILING OF SOUTHERN CALIFORNIA EDISON COMPANY (U 338-E) PURSUANT TO OR"
-              ]
-            },
-            {
-              "type": "RULING",
-              "cells": [
-                "September 25, 2026",
-                "RULING",
-                "ALJ/KAO/CPUC",
-                "EMAIL RULING GRANTING MOTION FOR PARTY STATUS OF USC CREDIT UNION."
-              ]
-            },
-            {
-              "type": "RULING",
-              "cells": [
-                "September 11, 2026",
-                "RULING",
-                "ALJ/KAO/CPUC",
-                "EMAIL RULING GRANTING MOTION FOR PARTY STATUS OF TRAVIS CREDIT UNION."
               ]
             }
           ],
@@ -519,19 +519,55 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655883",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886279",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592788",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655776",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631616326",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630733286",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630798116",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630922882",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330956",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629323156",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330839",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629331607",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=627962702",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=626716698",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=627962682"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330839"
           ],
           "sampleRows": [
+            {
+              "type": "COMPLIANCE  FILING",
+              "cells": [
+                "December 01, 2026",
+                "COMPLIANCE  FILING",
+                "Ava Community Energy",
+                "Ava Community Energy December 2026 Integrated Resource Plan Compliance Filing (P"
+              ]
+            },
+            {
+              "type": "LAW & MOTION",
+              "cells": [
+                "December 01, 2026",
+                "LAW & MOTION",
+                "Ava Community Energy",
+                "Motion Of Ava Community Energy For Leave To File Under Seal The Confidential Inf"
+              ]
+            },
+            {
+              "type": "LAW & MOTION",
+              "cells": [
+                "November 30, 2026",
+                "LAW & MOTION",
+                "Redwood Coast Energy Authority",
+                "Redwood Coast Energy Authority December 2026, IRP Procurement Compliance Filing "
+              ]
+            },
+            {
+              "type": "COMPLIANCE  FILING",
+              "cells": [
+                "November 30, 2026",
+                "COMPLIANCE  FILING",
+                "Redwood Coast Energy Authority",
+                "Redwood Coast Energy Authority December 2026, IRP Procurement Compliance Filing "
+              ]
+            },
             {
               "type": "NOTICE",
               "cells": [
@@ -539,42 +575,6 @@
                 "NOTICE",
                 "Small Business Utility Advcocates",
                 "Supplement; to the Notice of Intent to Claim Intervenor Compensation [corrected "
-              ]
-            },
-            {
-              "type": "REQUEST",
-              "cells": [
-                "November 18, 2026",
-                "REQUEST",
-                "Environmental Defense Fund",
-                "2nd Supplement; to Request for Intervenor Compensation for Contribution to D.26-"
-              ]
-            },
-            {
-              "type": "EXPARTE",
-              "cells": [
-                "November 18, 2026",
-                "EXPARTE",
-                "Environmental Defense Fund",
-                "Notice of Ex Parte Communication"
-              ]
-            },
-            {
-              "type": "EXPARTE",
-              "cells": [
-                "November 16, 2026",
-                "EXPARTE",
-                "CMMR/HARADA/CPUC",
-                "Decisionmaker Notice of Ex Parte Communication"
-              ]
-            },
-            {
-              "type": "EXPARTE",
-              "cells": [
-                "November 06, 2026",
-                "EXPARTE",
-                "Environmental Defense Fund",
-                "Environmental Defense Fund Three-Day Advanced Notice of Ex Parte Meeting"
               ]
             }
           ],
