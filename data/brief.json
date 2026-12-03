@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T12:18:40.698Z",
+  "generatedAt": "2026-12-03T16:22:18.310Z",
   "totals": {
-    "developments": 336,
-    "high": 75,
+    "developments": 344,
+    "high": 84,
     "quantitative": 20,
     "topics": 6
   },
   "topicCounts": {
     "Energy Efficiency": 31,
-    "Resource Adequacy / Planning": 194,
+    "Resource Adequacy / Planning": 202,
     "Building Decarbonization": 48,
     "DER / Rates": 33,
     "Demand Flexibility": 16,
@@ -16,7 +16,7 @@
   },
   "proceedingCounts": {
     "R.25-04-010": 31,
-    "R.25-06-019": 183,
+    "R.25-06-019": 191,
     "R.19-01-011": 47,
     "R.20-05-012": 19,
     "R.20-08-020": 13,
@@ -24,6 +24,57 @@
     "R.23-10-011": 11
   },
   "highRelevance": [
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "Reply Comments on Proposed Decision",
+      "filedBy": "San Diego Gas & Electric Company",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547572",
+      "date": "2026-11-24",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Impacts utility line extension rules and equity in tribal electrification, directly affecting grid modernization and infrastructure funding.",
+      "aiEnriched": true,
+      "firstSeen": "2026-11-25",
+      "similar": 2
+    },
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "Pacific Gas and Electric Company's Reply Comments on Commissioner Houck's Proposed Decision Addressing Electric Line Extension Subsidies on Tribal Lands",
+      "filedBy": "PACIFIC GAS AND ELECTRIC COMPANY",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631591806",
+      "date": "2026-11-24",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Addresses electric line extension subsidies on tribal lands, directly impacting infrastructure costs, equity, and grid access.",
+      "aiEnriched": true,
+      "firstSeen": "2026-11-25",
+      "similar": 0
+    },
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "Reply Comments of Southern California Edison Company on Assigned Commissioner's Proposed Decision Addressing Electric Line Extension Subsidies on Tribal Lands",
+      "filedBy": "Southern California Edison Company",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547569",
+      "date": "2026-11-24",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Southern California Edison's position on tribal line extension subsidies shapes utility infrastructure funding and equity mandates.",
+      "aiEnriched": true,
+      "firstSeen": "2026-11-25",
+      "similar": 0
+    },
     {
       "source": "CPUC R.25-04-010",
       "agency": "CPUC",
@@ -36,7 +87,7 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Opens stakeholder comment on GoGreen financing, directly impacting building decarbonization and energy efficiency financing strategies for clients.",
+      "impact": "Seeks stakeholder input on GoGreen financing, directly impacting building decarbonization and energy efficiency program funding.",
       "aiEnriched": true,
       "firstSeen": "2026-11-20",
       "similar": 0
@@ -46,17 +97,34 @@
       "agency": "CPUC",
       "docket": "R.19-01-011",
       "type": "Filing/Comments",
-      "headline": "Opening Comments on Proposed Decision",
-      "filedBy": "San Diego Gas & Electric Company",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630948793",
+      "headline": "Comments Of Southern California Edison Company (U 338-E) on Assigned Commissioner's Proposed Decision Addressing Electric Line Extension Subsidies on Tribal Lands",
+      "filedBy": "Southern California Edison Company",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630795082",
       "date": "2026-11-19",
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
+      "impact": "Provides utility perspective on line extension subsidies, impacting regulatory costs, grid investments, and tribal energy equity.",
+      "aiEnriched": true,
+      "firstSeen": "2026-11-19",
+      "similar": 0
+    },
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "Opening Comments on Proposed Decision",
+      "filedBy": "Sycuan Band of the Kumeyaay Nation",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547491",
+      "date": "2026-11-19",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Establishes stakeholder positions on CPUC line extension proposals, influencing long-term grid modernization and equity policy.",
       "aiEnriched": true,
       "firstSeen": "2026-11-20",
-      "similar": 2
+      "similar": 4
     },
     {
       "source": "CPUC R.25-04-010",
@@ -70,7 +138,7 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Modifies SCE's energy efficiency program plans, affecting regional program delivery, budgets, and efficiency portfolio execution for clients.",
+      "impact": "Modifies SCE's energy efficiency program plans, affecting portfolio delivery, budgets, and energy savings targets.",
       "aiEnriched": true,
       "firstSeen": "2026-11-11",
       "similar": 0
@@ -93,37 +161,20 @@
       "similar": 0
     },
     {
-      "source": "CPUC R.22-07-005",
+      "source": "CPUC R.20-08-020",
       "agency": "CPUC",
-      "docket": "R.22-07-005",
+      "docket": "R.20-08-020",
       "type": "Filing",
-      "headline": "Decisionmaker Notice of Ex Parte Communication. Khalil Johnson, Advisor to President Reynolds logs an ex parte meeting with Sierra Club, Industrious Labs, and the American Council for an Energy Efficient Economy on August 18, 2025 at 3:45 pm.",
-      "filedBy": "CPUC/COMMR/PresidentReynolds",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=625852090",
-      "date": "2026-10-22",
-      "topic": "Demand Flexibility",
+      "headline": "QUARTERLY DISADVANTAGED COMMUNITIES GREEN TARIFF REPORT FOR THIRD QUARTER 2026.",
+      "filedBy": "San Jose Clean Energy",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=626716624",
+      "date": "2026-10-28",
+      "topic": "DER / Rates",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Environmental and efficiency advocates discussed R.22-07-005 with CPUC leadership, shaping potential building decarbonization and efficiency policies.",
+      "impact": "Tracks clean energy deployment and green tariff program progress in disadvantaged communities, directly impacting equity and DAC program implementation.",
       "aiEnriched": true,
-      "firstSeen": "2026-10-23",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.22-07-005",
-      "agency": "CPUC",
-      "docket": "R.22-07-005",
-      "type": "Filing",
-      "headline": "Decisionmaker Notice of Ex Parte Communication. Khalil Johnson, Advisor to President Reynolds; Kerry Fleischer Chief of Staff to President Reynolds log an ex parte meeting with Public Advocates Office on August 13, 2025 at 1:00 pm.",
-      "filedBy": "CPUC/COMMR/PresidentReynolds",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=625267525",
-      "date": "2026-10-22",
-      "topic": "Demand Flexibility",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "The Public Advocates Office engaged CPUC leadership on R.22-07-005, influencing ratepayer impacts and equity considerations in the proceeding.",
-      "aiEnriched": true,
-      "firstSeen": "2026-10-23",
+      "firstSeen": "2026-10-28",
       "similar": 0
     },
     {
@@ -138,7 +189,7 @@
       "topic": "Demand Flexibility",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "The Vehicle-Grid Integration Council met with CPUC leadership on R.22-07-005, directly advancing demand flexibility and grid modernization priorities.",
+      "impact": "The Vehicle-Grid Integration Council met with CPUC leadership, signaling active advocacy around demand flexibility and EV grid integration.",
       "aiEnriched": true,
       "firstSeen": "2026-10-23",
       "similar": 0
@@ -158,23 +209,6 @@
       "impact": "Building Decarbonization ruling from CPUC. Contains figures/deadlines — capture the numbers. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
       "aiEnriched": false,
       "firstSeen": "2026-10-07",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.25-04-010",
-      "agency": "CPUC",
-      "docket": "R.25-04-010",
-      "type": "Filing",
-      "headline": "COMPLIANCE FILING OF SOUTHERN CALIFORNIA EDISON COMPANY (U 338-E) PURSUANT TO ORDERING PARAGRAPH 19 OF D.23-02-002.",
-      "filedBy": "Southern California Edison Company",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=621929429",
-      "date": "2026-10-01",
-      "topic": "Energy Efficiency",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Ensures SCE compliance with equity and energy efficiency directives, shaping program access and delivery standards for vulnerable communities.",
-      "aiEnriched": true,
-      "firstSeen": "2026-10-02",
       "similar": 0
     },
     {
@@ -244,40 +278,6 @@
       "aiEnriched": false,
       "firstSeen": "2026-09-17",
       "similar": 0
-    },
-    {
-      "source": "CPUC R.19-01-011",
-      "agency": "CPUC",
-      "docket": "R.19-01-011",
-      "type": "Ruling",
-      "headline": "Assigned Commissioner's Ruling Regarding Modifications to The Prohibition on High Global Warming Potential Refrigerants Used in Appliances Incentivized by Building Decarbonization Programs",
-      "filedBy": "CMMR/HOUCK/CPUC",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=618565377",
-      "date": "2026-09-15",
-      "topic": "Building Decarbonization",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Building Decarbonization ruling from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
-      "firstSeen": "2026-09-16",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.19-01-011",
-      "agency": "CPUC",
-      "docket": "R.19-01-011",
-      "type": "Filing/Comments",
-      "headline": "COMMENTS OF SAN DIEGO GAS & ELECTRIC COMPANY (U 902-M)  ON DRAFT RESOLUTION E-5472.",
-      "filedBy": "San Diego Gas & Electric Company",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=618439673",
-      "date": "2026-09-14",
-      "topic": "Building Decarbonization",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
-      "aiEnriched": false,
-      "firstSeen": "2026-09-16",
-      "similar": 0
     }
   ],
   "quantitative": [
@@ -327,7 +327,7 @@
       "topic": "DER / Rates",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Proposed decision to close Rulemaking 20-05-12 with schedule for opening and reply comments.",
+      "impact": "The proposed decision and schedule to close Rulemaking 20-05-12 establish deadlines for stakeholders to weigh in on terminating the proceeding.",
       "aiEnriched": true,
       "firstSeen": "2026-08-14",
       "similar": 0
@@ -462,7 +462,7 @@
       "topic": "Resource Adequacy / Planning",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Sets procedural deadlines for intervenor compensation filings, with no direct bearing on core technical or programmatic priorities.",
+      "impact": "Outlines procedural schedules and compensation details for intervenors, maintaining administrative transparency without directly altering technical program requirements.",
       "firstSeen": "2026-07-04",
       "aiEnriched": true,
       "filedBy": "ALJ/CHIV/CPUC",
@@ -486,5 +486,5 @@
       "similar": 0
     }
   ],
-  "narrative": "In Energy Efficiency (R.25-04-010), an ALJ ruling seeks comments on GoGreen Financing issues, while Southern California Edison submitted program report amendments and compliance filings, and credit unions pursued party status. \n\nIn Building Decarbonization (R.19-01-011), activity centered on a Proposed Decision addressing electric line extension subsidies on tribal lands, with opening comments capped at 15 pages due November 19, 2026, and reply comments due five days later. This proceeding also saw rulings on high GWP refrigerants, tribal consultations, and party status for the Sycuan Band. \n\nIn Demand Flexibility (R.22-07-005), decisionmaker ex parte notices logged meetings involving President Reynolds’ office, environmental advocates, and the Vehicle-Grid Integration Council. \n\nClient attention should focus on tracking the GoGreen Financing comments in the efficiency proceeding and reviewing the tribal lands line extension subsidies decision for equity implications."
+  "narrative": "In the Energy Efficiency proceeding (R.25-04-010), an ALJ ruling was issued seeking comments on GoGreen Financing issues, supported by recent party status grants to financial institutions like Travis Credit Union and California Coast Credit Union, alongside Southern California Edison’s amendments to its 2025 energy efficiency annual report. This requires client attention regarding financing mechanisms and program modifications. \n\nFor Building Decarbonization (R.19-01-011), activity centered on Commissioner Houck’s Proposed Decision addressing electric line extension subsidies on tribal lands, with opening and reply comments filed through late November by utilities including PG&E and SCE, following tribal consultation notes and party status updates for the Jamul Indian Village and Sycuan Band of the Kumeyaay Nation. \n\nAdditional regulatory updates include the Q3 2026 Disadvantaged Communities Green Tariff report under R.20-08-020 and an ex parte notice regarding vehicle-grid integration in R.22-07-005."
 }

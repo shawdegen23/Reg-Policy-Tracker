@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-02T12:16:37.544Z",
+  "ranAt": "2026-12-03T16:19:31.689Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -519,26 +519,35 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655883",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886279",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592788",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655776",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631616326",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630733286",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630798116",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630922882",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330956",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629323156",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330839"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633691977",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592820",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592816",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655889",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633854007",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634068497",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632792491",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655916",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655913",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592825",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655794"
           ],
           "sampleRows": [
             {
+              "type": "LAW & MOTION",
+              "cells": [
+                "December 01, 2026",
+                "LAW & MOTION",
+                "San Diego Gas & Electric Company",
+                "Motion for Leave to File Under Seal Its December 2026 Integrated Resource Plan C"
+              ]
+            },
+            {
               "type": "COMPLIANCE  FILING",
               "cells": [
                 "December 01, 2026",
                 "COMPLIANCE  FILING",
-                "Ava Community Energy",
-                "Ava Community Energy December 2026 Integrated Resource Plan Compliance Filing (P"
+                "The Regents of the University of California",
+                "[Public Version] December 2026 Integrated Resource Plan Procurement Update"
               ]
             },
             {
@@ -546,35 +555,26 @@
               "cells": [
                 "December 01, 2026",
                 "LAW & MOTION",
-                "Ava Community Energy",
-                "Motion Of Ava Community Energy For Leave To File Under Seal The Confidential Inf"
-              ]
-            },
-            {
-              "type": "LAW & MOTION",
-              "cells": [
-                "November 30, 2026",
-                "LAW & MOTION",
-                "Redwood Coast Energy Authority",
-                "Redwood Coast Energy Authority December 2026, IRP Procurement Compliance Filing "
+                "Marin Clean Energy",
+                "Motion for Leave to File the Confidential Version of December 1, 2026 Integrated"
               ]
             },
             {
               "type": "COMPLIANCE  FILING",
               "cells": [
-                "November 30, 2026",
+                "December 01, 2026",
                 "COMPLIANCE  FILING",
-                "Redwood Coast Energy Authority",
-                "Redwood Coast Energy Authority December 2026, IRP Procurement Compliance Filing "
+                "Apple Valley Choice Energy",
+                "[Public Version] December 2026 Integrated Resource Plan Procurement Update"
               ]
             },
             {
-              "type": "NOTICE",
+              "type": "COMPLIANCE  FILING",
               "cells": [
-                "November 23, 2026",
-                "NOTICE",
-                "Small Business Utility Advcocates",
-                "Supplement; to the Notice of Intent to Claim Intervenor Compensation [corrected "
+                "December 01, 2026",
+                "COMPLIANCE  FILING",
+                "Pacific Gas and Electric Company",
+                "[Public Version] Compliance Filing on the Status of Procurement Required by Deci"
               ]
             }
           ],
