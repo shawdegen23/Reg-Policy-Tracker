@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-04T10:56:46.297Z",
+  "ranAt": "2026-12-04T21:50:01.152Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -436,6 +436,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2005012#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2005012#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2005012#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322480",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631508767",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620598659",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=617666029",
@@ -445,10 +446,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=612777782",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=611970655",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=610354199",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=610353765",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=607089153"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=610353765"
           ],
           "sampleRows": [
+            {
+              "type": "MOTION",
+              "cells": [
+                "December 02, 2026",
+                "MOTION",
+                "Shawn Yashar",
+                "MOTION FOR PARTY STATUS UNDER RULE 1.4"
+              ]
+            },
             {
               "type": "REQUEST",
               "cells": [
@@ -483,15 +492,6 @@
                 "COMMENTS",
                 "California Solar & Storage Association",
                 "Comments of the California Solar & Storage Association on the Proposed Decision "
-              ]
-            },
-            {
-              "type": "PROPOSED DECISION",
-              "cells": [
-                "August 14, 2026",
-                "PROPOSED DECISION",
-                "COM/DOUGLAS/CPUC",
-                "Proposed Decision Closing Rulemaking 20-05-012.Opening comments, which shall not"
               ]
             }
           ],

@@ -1,46 +1,29 @@
 {
-  "generatedAt": "2026-12-04T11:00:33.799Z",
+  "generatedAt": "2026-12-04T21:51:35.389Z",
   "totals": {
-    "developments": 348,
-    "high": 73,
+    "developments": 349,
+    "high": 72,
     "quantitative": 20,
     "topics": 6
   },
   "topicCounts": {
+    "DER / Rates": 34,
     "Energy Efficiency": 31,
     "Resource Adequacy / Planning": 206,
     "Building Decarbonization": 48,
-    "DER / Rates": 33,
     "Demand Flexibility": 16,
     "General / Cross-cutting": 14
   },
   "proceedingCounts": {
+    "R.20-05-012": 20,
     "R.25-04-010": 31,
     "R.25-06-019": 195,
     "R.19-01-011": 47,
-    "R.20-05-012": 19,
     "R.20-08-020": 13,
     "R.22-07-005": 16,
     "R.23-10-011": 11
   },
   "highRelevance": [
-    {
-      "source": "CPUC R.25-04-010",
-      "agency": "CPUC",
-      "docket": "R.25-04-010",
-      "type": "Ruling",
-      "headline": "E-Mail Ruling Granting Motion for Party Status of U.S. Green Building Council California",
-      "filedBy": "ALJ/KAO/CPUC",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886277",
-      "date": "2026-12-01",
-      "topic": "Energy Efficiency",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "USGBC-CA gained party status in R.25-04-010, allowing them to shape proceeding outcomes on building decarbonization and efficiency.",
-      "aiEnriched": true,
-      "firstSeen": "2026-12-02",
-      "similar": 0
-    },
     {
       "source": "CPUC R.25-04-010",
       "agency": "CPUC",
@@ -53,7 +36,7 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "CPUC seeks stakeholder feedback on GoGreen Financing, directly impacting clean energy financing and building decarbonization programs.",
+      "impact": "Initiates stakeholder feedback on GoGreen Financing, directly impacting clean energy financing options for building upgrades and efficiency.",
       "aiEnriched": true,
       "firstSeen": "2026-11-20",
       "similar": 0
@@ -74,23 +57,6 @@
       "aiEnriched": true,
       "firstSeen": "2026-11-20",
       "similar": 2
-    },
-    {
-      "source": "CPUC R.25-04-010",
-      "agency": "CPUC",
-      "docket": "R.25-04-010",
-      "type": "Filing",
-      "headline": "Southern California Edison Company's (U 338-E) Amendments To Its 2025 Annual Report for Energy Efficiency Programs",
-      "filedBy": "Southern California Edison Company",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330973",
-      "date": "2026-11-04",
-      "topic": "Energy Efficiency",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "SCE's amended 2025 report adjusts planned energy efficiency program deployments, affecting local implementation and portfolio metrics.",
-      "aiEnriched": true,
-      "firstSeen": "2026-11-11",
-      "similar": 0
     },
     {
       "source": "CPUC R.19-01-011",
@@ -121,7 +87,7 @@
       "topic": "Demand Flexibility",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Clean energy and efficiency advocates met with CPUC leadership, signaling advocacy pushes relevant to building decarbonization and efficiency.",
+      "impact": "Environmental and efficiency advocates discussed R.22-07-005 with CPUC leadership, shaping potential building decarbonization and efficiency policies.",
       "aiEnriched": true,
       "firstSeen": "2026-10-23",
       "similar": 0
@@ -138,7 +104,7 @@
       "topic": "Demand Flexibility",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "The Vehicle-Grid Integration Council met with CPUC leadership, directly touching on demand flexibility and grid modernization priorities.",
+      "impact": "The Vehicle-Grid Integration Council met with CPUC advisors, directly influencing demand flexibility and grid modernization policy directions.",
       "aiEnriched": true,
       "firstSeen": "2026-10-23",
       "similar": 0
@@ -278,6 +244,40 @@
       "aiEnriched": false,
       "firstSeen": "2026-09-09",
       "similar": 0
+    },
+    {
+      "source": "CPUC R.25-04-010",
+      "agency": "CPUC",
+      "docket": "R.25-04-010",
+      "type": "Ruling",
+      "headline": "This email ruling grants the August 26, 2026 motion for party status of California Coast Credit Union, in accordance with Rule 1.4 of the Commission's Rules of Practice and Procedure.",
+      "filedBy": "ALJ/KAO/CPUC",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=616587986",
+      "date": "2026-08-27",
+      "topic": "Energy Efficiency",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Energy Efficiency ruling from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
+      "firstSeen": "2026-08-27",
+      "similar": 0
+    },
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "Reply Comments on Assigned Commissioner's Amended Phase 3B Scoping Memo and Ruling. Please Note: ALJ Carolyn Sisto authorized the acceptance of this late filing via email sent on August  24, 2026.",
+      "filedBy": "Small Business Utility Advocates",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=615927634",
+      "date": "2026-08-24",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
+      "firstSeen": "2026-08-24",
+      "similar": 0
     }
   ],
   "quantitative": [
@@ -326,8 +326,8 @@
       "date": "2026-08-14",
       "topic": "DER / Rates",
       "dataType": "Quantitative",
-      "relevance": "Low",
-      "impact": "The proposed decision to close Rulemaking 20-05-12 sets procedural deadlines for final stakeholder feedback before proceeding termination.",
+      "relevance": "Medium",
+      "impact": "Proposed decision to close R.20-05-12 sets procedural deadlines for comments, marking the final phase of this docket.",
       "aiEnriched": true,
       "firstSeen": "2026-08-14",
       "similar": 0
@@ -462,7 +462,7 @@
       "topic": "Resource Adequacy / Planning",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Outlines procedural schedules and intervenor compensation matters, minimally impacting direct program operations for TEC clients.",
+      "impact": "Establishes procedural deadlines for intervenor compensation comments, though direct programmatic impacts on TEC's core technical work are minimal.",
       "firstSeen": "2026-07-04",
       "aiEnriched": true,
       "filedBy": "ALJ/CHIV/CPUC",
@@ -486,5 +486,5 @@
       "similar": 0
     }
   ],
-  "narrative": "In the Energy Efficiency proceeding (R.25-04-010), recent updates feature an ALJ ruling seeking comments on GoGreen Financing issues, alongside party status grants to USGBC California, Travis Credit Union, and California Coast Credit Union. Southern California Edison also filed amendments to its 2025 Annual Report. \n\nUnder the Building Decarbonization proceeding (R.19-01-011), activity centered on a Proposed Decision addressing electric line extension subsidies on Tribal lands, which prompted opening comments by November 19, 2026, and reply comments due five days later. Additional developments included rulings on high global warming potential refrigerants, tribal consultation notes, and new party status for the Sycuan Band of the Kumeyaay Nation. \n\nFor Demand Flexibility (R.22-07-005), recent ex parte notices show meetings involving President Reynolds’ advisor regarding energy efficiency, equity, and vehicle-grid integration. \n\nClient attention should focus on tracking GoGreen Financing directives in R.25-04-010 and monitoring ongoing equity and tribal subsidy provisions in R.19-01-011."
+  "narrative": "In the Energy Efficiency proceeding (R.25-04-010), an Administrative Law Judge issued a ruling seeking comments on GoGreen Financing issues, alongside recent party status grants to financial institutions including Travis Credit Union and California Coast Credit Union. Client attention is required here regarding financing program structures. \n\nWithin Building Decarbonization (R.19-01-011), activity centers on a proposed decision addressing electric line extension subsidies on tribal lands, which drew opening comments on November 19, 2026, and reply comments due five days later. This docket also saw rulings on tribal consultations, party status updates for the Sycuan Band of the Kumeyaay Nation, and refrigerant rules. \n\nFinally, Demand Flexibility (R.22-07-005) filings include ex parte notices detailing meetings involving President Reynolds’ advisor regarding efficiency, advocacy groups, and vehicle-grid integration, while a Resource Adequacy rehearing application was filed in R.23-10-011."
 }
