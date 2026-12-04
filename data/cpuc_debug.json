@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-03T16:19:31.689Z",
+  "ranAt": "2026-12-04T10:56:46.297Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -520,16 +520,16 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633691977",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634068520",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655933",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655932",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592820",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592816",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655889",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886312",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633854007",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634068497",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632792491",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655916",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655913",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592825",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655794"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632792491"
           ],
           "sampleRows": [
             {
@@ -546,7 +546,7 @@
               "cells": [
                 "December 01, 2026",
                 "COMPLIANCE  FILING",
-                "The Regents of the University of California",
+                "Sonoma Clean Power Authority",
                 "[Public Version] December 2026 Integrated Resource Plan Procurement Update"
               ]
             },
@@ -555,8 +555,8 @@
               "cells": [
                 "December 01, 2026",
                 "LAW & MOTION",
-                "Marin Clean Energy",
-                "Motion for Leave to File the Confidential Version of December 1, 2026 Integrated"
+                "Valley Clean Energy Alliance",
+                "Motion for Leave to File Under Seal Confidential Versions of Its December 2026 I"
               ]
             },
             {
@@ -564,17 +564,17 @@
               "cells": [
                 "December 01, 2026",
                 "COMPLIANCE  FILING",
-                "Apple Valley Choice Energy",
+                "Commercial Energy of Montana",
+                "December 2026 Integrated Resource Plan Procurement Update"
+              ]
+            },
+            {
+              "type": "COMPLIANCE  FILING",
+              "cells": [
+                "December 01, 2026",
+                "COMPLIANCE  FILING",
+                "The Regents of the University of California",
                 "[Public Version] December 2026 Integrated Resource Plan Procurement Update"
-              ]
-            },
-            {
-              "type": "COMPLIANCE  FILING",
-              "cells": [
-                "December 01, 2026",
-                "COMPLIANCE  FILING",
-                "Pacific Gas and Electric Company",
-                "[Public Version] Compliance Filing on the Status of Procurement Required by Deci"
               ]
             }
           ],
