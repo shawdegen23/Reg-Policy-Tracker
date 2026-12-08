@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-05T03:22:23.151Z",
+  "ranAt": "2026-12-08T03:22:17.201Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -21,6 +21,8 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297867",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634286138",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886277",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632188650",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327",
@@ -29,11 +31,27 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620720776",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=617666056",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620549635",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=617559078",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=616587986",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=616587427"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=617559078"
           ],
           "sampleRows": [
+            {
+              "type": "MOTION",
+              "cells": [
+                "December 07, 2026",
+                "MOTION",
+                "California Coalition for Community Investment",
+                "Motion for Party Status of California Coalition for Community Investment"
+              ]
+            },
+            {
+              "type": "MOTION",
+              "cells": [
+                "December 07, 2026",
+                "MOTION",
+                "National Energy Improvement Fund",
+                "Motion for Party Status of National Energy Improvement Fund, LLC"
+              ]
+            },
             {
               "type": "RULING",
               "cells": [
@@ -59,24 +77,6 @@
                 "RULING",
                 "ALJ/ FITCH/ CPUC",
                 "Administrative Law Judge's Ruling Seeking Comments on GoGreen Financing Issues"
-              ]
-            },
-            {
-              "type": "AMENDMENT",
-              "cells": [
-                "November 04, 2026",
-                "AMENDMENT",
-                "Southern California Edison Company",
-                "Southern California Edison Company's (U 338-E) Amendments To Its 2025 Annual Rep"
-              ]
-            },
-            {
-              "type": "COMPLIANCE  FILING",
-              "cells": [
-                "October 01, 2026",
-                "COMPLIANCE  FILING",
-                "Southern California Edison Company",
-                "COMPLIANCE FILING OF SOUTHERN CALIFORNIA EDISON COMPANY (U 338-E) PURSUANT TO OR"
               ]
             }
           ],
@@ -187,6 +187,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2207005#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2207005#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2207005#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634286132",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=625126324",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=625852090",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=625267525",
@@ -196,17 +197,16 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=606860960",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=606827971",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=604864451",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=604725341",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=604536632"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=604725341"
           ],
           "sampleRows": [
             {
-              "type": "EXPARTE",
+              "type": "PROPOSED DECISION",
               "cells": [
-                "October 22, 2026",
-                "EXPARTE",
-                "CPUC/COMMR/PresidentReynolds",
-                "Decisionmaker Notice of Ex Parte Communication. Khalil Johnson, Advisor to Presi"
+                "December 07, 2026",
+                "PROPOSED DECISION",
+                "ALJ/SISTO/CPUC",
+                "Proposed Decision Granting Intervenor Compensation to Small Business Utility Adv"
               ]
             },
             {
@@ -239,10 +239,10 @@
             {
               "type": "EXPARTE",
               "cells": [
-                "July 30, 2026",
+                "October 22, 2026",
                 "EXPARTE",
-                "CMMR/JOHN_REYNOLDS/CPUC",
-                "DECISIONMAKER NOTICE OF EXPARTE COMMUNICATION."
+                "CPUC/COMMR/PresidentReynolds",
+                "Decisionmaker Notice of Ex Parte Communication. Khalil Johnson, Advisor to Presi"
               ]
             }
           ],
@@ -519,7 +519,9 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634491770",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633691977",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297857",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634068520",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655933",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655932",
@@ -527,11 +529,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592816",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655889",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886312",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633854007",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634068497",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632792491"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633854007"
           ],
           "sampleRows": [
+            {
+              "type": "RULING",
+              "cells": [
+                "December 03, 2026",
+                "RULING",
+                "ALJ/ FITCH/ CPUC",
+                "Email Ruling Granting Motion for Party Status of Volt Energy, LLC"
+              ]
+            },
             {
               "type": "LAW & MOTION",
               "cells": [
@@ -539,6 +548,15 @@
                 "LAW & MOTION",
                 "San Diego Gas & Electric Company",
                 "Motion for Leave to File Under Seal Its December 2026 Integrated Resource Plan C"
+              ]
+            },
+            {
+              "type": "LAW & MOTION",
+              "cells": [
+                "December 01, 2026",
+                "LAW & MOTION",
+                "Shell Energy North America (US), L.P.",
+                "Motion for Leave to File Under Seal Confidential Portions of Its December 2026 I"
               ]
             },
             {
@@ -557,24 +575,6 @@
                 "LAW & MOTION",
                 "Valley Clean Energy Alliance",
                 "Motion for Leave to File Under Seal Confidential Versions of Its December 2026 I"
-              ]
-            },
-            {
-              "type": "COMPLIANCE  FILING",
-              "cells": [
-                "December 01, 2026",
-                "COMPLIANCE  FILING",
-                "Commercial Energy of Montana",
-                "December 2026 Integrated Resource Plan Procurement Update"
-              ]
-            },
-            {
-              "type": "COMPLIANCE  FILING",
-              "cells": [
-                "December 01, 2026",
-                "COMPLIANCE  FILING",
-                "The Regents of the University of California",
-                "[Public Version] December 2026 Integrated Resource Plan Procurement Update"
               ]
             }
           ],
