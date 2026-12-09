@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-08T03:22:17.201Z",
+  "ranAt": "2026-12-09T00:33:34.000Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -519,6 +519,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635319580",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634491770",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633691977",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297857",
@@ -528,10 +529,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592820",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592816",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655889",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886312",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633854007"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886312"
           ],
           "sampleRows": [
+            {
+              "type": "EXPARTE",
+              "cells": [
+                "December 08, 2026",
+                "EXPARTE",
+                "EDF power solutions",
+                "Notice of Ex Parte Communication"
+              ]
+            },
             {
               "type": "RULING",
               "cells": [
@@ -566,15 +575,6 @@
                 "COMPLIANCE  FILING",
                 "Sonoma Clean Power Authority",
                 "[Public Version] December 2026 Integrated Resource Plan Procurement Update"
-              ]
-            },
-            {
-              "type": "LAW & MOTION",
-              "cells": [
-                "December 01, 2026",
-                "LAW & MOTION",
-                "Valley Clean Energy Alliance",
-                "Motion for Leave to File Under Seal Confidential Versions of Its December 2026 I"
               ]
             }
           ],
