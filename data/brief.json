@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-09T00:34:45.789Z",
+  "generatedAt": "2026-12-10T04:57:22.766Z",
   "totals": {
-    "developments": 355,
-    "high": 75,
-    "quantitative": 21,
+    "developments": 361,
+    "high": 76,
+    "quantitative": 22,
     "topics": 6
   },
   "topicCounts": {
-    "Resource Adequacy / Planning": 209,
-    "Energy Efficiency": 33,
+    "Energy Efficiency": 36,
+    "Resource Adequacy / Planning": 212,
     "Demand Flexibility": 17,
     "DER / Rates": 34,
     "Building Decarbonization": 48,
     "General / Cross-cutting": 14
   },
   "proceedingCounts": {
-    "R.25-06-019": 198,
-    "R.25-04-010": 33,
+    "R.25-04-010": 36,
+    "R.25-06-019": 201,
     "R.22-07-005": 17,
     "R.20-05-012": 20,
     "R.19-01-011": 47,
@@ -29,23 +29,6 @@
       "agency": "CPUC",
       "docket": "R.25-04-010",
       "type": "Ruling",
-      "headline": "E-Mail Ruling Granting Motion for Party Status of U.S. Green Building Council California",
-      "filedBy": "ALJ/KAO/CPUC",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886277",
-      "date": "2026-12-01",
-      "topic": "Energy Efficiency",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Grants USGBC-CA formal party status, ensuring green building and building decarbonization perspectives are actively represented in the proceeding.",
-      "aiEnriched": true,
-      "firstSeen": "2026-12-02",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.25-04-010",
-      "agency": "CPUC",
-      "docket": "R.25-04-010",
-      "type": "Ruling",
       "headline": "Administrative Law Judge's Ruling Seeking Comments on GoGreen Financing Issues",
       "filedBy": "ALJ/ FITCH/ CPUC",
       "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327",
@@ -53,7 +36,7 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Directly impacts financing options for energy efficiency and building upgrades, influencing program structures relevant to TEC's clients.",
+      "impact": "Opens a comment period on GoGreen Financing, directly impacting clean energy financing, equity, and energy efficiency program structures.",
       "aiEnriched": true,
       "firstSeen": "2026-11-20",
       "similar": 0
@@ -73,7 +56,7 @@
       "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
       "aiEnriched": true,
       "firstSeen": "2026-11-20",
-      "similar": 2
+      "similar": 3
     },
     {
       "source": "CPUC R.25-04-010",
@@ -121,7 +104,7 @@
       "topic": "DER / Rates",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Tracks DAC Green Tariff progress, directly impacting equity and clean energy access in disadvantaged communities.",
+      "impact": "Tracks DAC Green Tariff program progress, impacting equity and clean energy access in disadvantaged communities.",
       "aiEnriched": true,
       "firstSeen": "2026-10-28",
       "similar": 0
@@ -278,9 +261,43 @@
       "aiEnriched": false,
       "firstSeen": "2026-08-27",
       "similar": 0
+    },
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "Reply Comments on Assigned Commissioner's Amended Phase 3B Scoping Memo and Ruling. Please Note: ALJ Carolyn Sisto authorized the acceptance of this late filing via email sent on August  24, 2026.",
+      "filedBy": "Small Business Utility Advocates",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=615927634",
+      "date": "2026-08-24",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
+      "firstSeen": "2026-08-24",
+      "similar": 0
     }
   ],
   "quantitative": [
+    {
+      "source": "CPUC R.25-06-019",
+      "agency": "CPUC",
+      "docket": "R.25-06-019",
+      "type": "Ruling",
+      "headline": "Administrative Law Judge's Ruling Seeking Comments on Allocation of Decision 26-02-057 Procurement Responsibility Among Load Serving Entities",
+      "filedBy": "ALJ/FITCH/CPUC",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634547970",
+      "date": "2026-12-09",
+      "topic": "Resource Adequacy / Planning",
+      "dataType": "Quantitative",
+      "relevance": "Medium",
+      "impact": "Resource Adequacy / Planning ruling from CPUC. Contains figures/deadlines — capture the numbers. Flagged medium client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
+      "firstSeen": "2026-12-10",
+      "similar": 0
+    },
     {
       "source": "CPUC R.22-07-005",
       "agency": "CPUC",
@@ -293,7 +310,7 @@
       "topic": "Demand Flexibility",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Routine CPUC intervenor compensation award for Small Business Utility Advocates. Minimal direct impact on TEC client programs or operations.",
+      "impact": "Involves procedural intervenor compensation. Does not impact TEC's core technical or programmatic focus areas.",
       "aiEnriched": true,
       "firstSeen": "2026-12-08",
       "similar": 0
@@ -343,8 +360,8 @@
       "date": "2026-08-14",
       "topic": "DER / Rates",
       "dataType": "Quantitative",
-      "relevance": "Medium",
-      "impact": "Proposed decision to close R.20-05-12 with set comment timelines, marking the wind-down of active policy debates in this docket.",
+      "relevance": "Low",
+      "impact": "Proposed decision to close R.20-05-012 sets briefing schedules for winding down the proceeding.",
       "aiEnriched": true,
       "firstSeen": "2026-08-14",
       "similar": 0
@@ -479,7 +496,7 @@
       "topic": "Resource Adequacy / Planning",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Outlines procedural deadlines for intervenor compensation comments, a routine administrative step with no direct impact on technical frameworks.",
+      "impact": "Addresses intervenor compensation and sets procedural deadlines for comments, maintaining administrative processes for the closed rulemaking.",
       "firstSeen": "2026-07-04",
       "aiEnriched": true,
       "filedBy": "ALJ/CHIV/CPUC",
@@ -503,5 +520,5 @@
       "similar": 0
     }
   ],
-  "narrative": "In the Energy Efficiency proceeding (R.25-04-010), activity centers on program administration and stakeholder expansion. Southern California Edison submitted amendments to its 2025 Annual Report, an ALJ ruling sought comments on GoGreen Financing issues, and new party status was granted to U.S. Green Building Council California, Travis Credit Union, and California Coast Credit Union. \n\nUnder Building Decarbonization (R.19-01-011), proceedings focused on tribal consultations, party status for the Sycuan Band of the Kumeyaay Nation, refrigerant modifications, and a proposed decision addressing electric line extension subsidies on tribal lands. \n\nFor Demand Flexibility (R.22-07-005), a proposed decision addresses Small Business Utility Advocates' intervenor compensation, with opening comments (max 15 pages) due December 27, 2026, and replies due five days later. \n\nClients should monitor the GoGreen Financing inquiries and track the December 27 demand flexibility comment deadline."
+  "narrative": "In the Energy Efficiency proceeding (R.25-04-010), activity centers on GoGreen Financing issues following an ALJ ruling seeking comments, alongside Southern California Edison’s amendments to its 2025 annual report and new party status entries from credit unions. \n\nUnder Building Decarbonization (R.19-01-011), recent focus addresses electric line extension subsidies on tribal lands, high global warming potential refrigerant prohibitions, and party status updates for tribal nations. \n\nIn Demand Flexibility (R.22-07-005), an ALJ proposed decision on intervenor compensation sets opening comments (max 15 pages) due December 27, 2026, and reply comments due 5 days later. \n\nFinally, Resource Adequacy (R.25-06-019) initiated a ruling on procuring responsibility allocations among load-serving entities, while DER and rates oversight continued via the Disadvantaged Communities Green Tariff report. Client attention should focus on the upcoming December 27 demand flexibility comment deadline and ongoing GoGreen financing developments."
 }

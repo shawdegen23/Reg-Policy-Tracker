@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-09T00:33:34.000Z",
+  "ranAt": "2026-12-10T04:55:28.829Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -21,19 +21,37 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322550",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322536",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297867",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634286138",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322533",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886277",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632188650",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330973",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=621929429",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620720776",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=617666056",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620549635",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=617559078"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620720776"
           ],
           "sampleRows": [
+            {
+              "type": "RULING",
+              "cells": [
+                "December 09, 2026",
+                "RULING",
+                "ALJ/KAO/CPUC,ALJ/FITCH/CPUC",
+                "Email Ruling Granting Motion for Party Status of NuWave Energy Solutions, LLC"
+              ]
+            },
+            {
+              "type": "RULING",
+              "cells": [
+                "December 08, 2026",
+                "RULING",
+                "ALJ/FITCH/CPUC",
+                "Email Ruling Granting Two Motions for Party Status"
+              ]
+            },
             {
               "type": "MOTION",
               "cells": [
@@ -53,30 +71,12 @@
               ]
             },
             {
-              "type": "RULING",
-              "cells": [
-                "December 01, 2026",
-                "RULING",
-                "ALJ/KAO/CPUC",
-                "E-Mail Ruling Granting Motion for Party Status of U.S. Green Building Council Ca"
-              ]
-            },
-            {
               "type": "MOTION",
               "cells": [
-                "November 30, 2026",
+                "December 04, 2026",
                 "MOTION",
-                "U.S. Green Building Council California",
-                "Motion for Party Status of US Green Building Council California"
-              ]
-            },
-            {
-              "type": "RULING",
-              "cells": [
-                "November 20, 2026",
-                "RULING",
-                "ALJ/ FITCH/ CPUC",
-                "Administrative Law Judge's Ruling Seeking Comments on GoGreen Financing Issues"
+                "NuWave Energy Solutions, LLC",
+                "Motion for Party Status of NuWave Energy Solutions, LLC"
               ]
             }
           ],
@@ -519,19 +519,28 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634547970",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635319580",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634491770",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635510369",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634460207",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633691977",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297857",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634068520",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655933",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655932",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592820",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592816",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655889",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886312"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592820"
           ],
           "sampleRows": [
+            {
+              "type": "RULING",
+              "cells": [
+                "December 09, 2026",
+                "RULING",
+                "ALJ/FITCH/CPUC",
+                "Administrative Law Judge's Ruling Seeking Comments on Allocation of Decision 26-"
+              ]
+            },
             {
               "type": "EXPARTE",
               "cells": [
@@ -553,28 +562,19 @@
             {
               "type": "LAW & MOTION",
               "cells": [
-                "December 01, 2026",
+                "December 02, 2026",
                 "LAW & MOTION",
-                "San Diego Gas & Electric Company",
-                "Motion for Leave to File Under Seal Its December 2026 Integrated Resource Plan C"
-              ]
-            },
-            {
-              "type": "LAW & MOTION",
-              "cells": [
-                "December 01, 2026",
-                "LAW & MOTION",
-                "Shell Energy North America (US), L.P.",
-                "Motion for Leave to File Under Seal Confidential Portions of Its December 2026 I"
+                "3 Phases Renewables Inc.",
+                "Motion to File Under Seal Confidential Version of Semi-Annual and Mid-term Relia"
               ]
             },
             {
               "type": "COMPLIANCE  FILING",
               "cells": [
-                "December 01, 2026",
+                "December 02, 2026",
                 "COMPLIANCE  FILING",
-                "Sonoma Clean Power Authority",
-                "[Public Version] December 2026 Integrated Resource Plan Procurement Update"
+                "3 Phases Renewables Inc.",
+                "[Public Version] Semi-Annual Mid-Term Reliability Procurement Report. Please Not"
               ]
             }
           ],
