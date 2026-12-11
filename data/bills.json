@@ -1,5 +1,31 @@
 [
   {
+    "number": "AB76",
+    "title": "Electricity.",
+    "lastAction": "Introduced. To print.",
+    "lastActionDate": "2026-12-10",
+    "status": "1",
+    "url": "https://legiscan.com/CA/bill/AB76/2027",
+    "changeHash": "fa9945d1293ba70c6dcf72c8a131e513",
+    "stage": 0,
+    "prevStage": null,
+    "isNew": true,
+    "isUpdated": false
+  },
+  {
+    "number": "AB54",
+    "title": "Public utilities.",
+    "lastAction": "From printer. May be heard in committee January 8.",
+    "lastActionDate": "2026-12-09",
+    "status": "1",
+    "url": "https://legiscan.com/CA/bill/AB54/2027",
+    "changeHash": "5abba37959b3b39041de8acb892eeb4e",
+    "stage": 1,
+    "prevStage": 0,
+    "isNew": false,
+    "isUpdated": true
+  },
+  {
     "number": "AB10",
     "title": "Electricity and natural gas: legislation imposing mandated programs and requirements: third-party review.",
     "lastAction": "From printer. May be heard in committee January 7.",
@@ -8,8 +34,8 @@
     "url": "https://legiscan.com/CA/bill/AB10/2027",
     "changeHash": "c7d163cce7b4e1978c30815b3f29b6c3",
     "stage": 1,
-    "prevStage": null,
-    "isNew": true,
+    "prevStage": 1,
+    "isNew": false,
     "isUpdated": false
   },
   {
@@ -21,8 +47,8 @@
     "url": "https://legiscan.com/CA/bill/AB34/2027",
     "changeHash": "4acd8e60a922a1d38ecf7237a93f4a7d",
     "stage": 1,
-    "prevStage": null,
-    "isNew": true,
+    "prevStage": 1,
+    "isNew": false,
     "isUpdated": false
   },
   {
@@ -34,34 +60,8 @@
     "url": "https://legiscan.com/CA/bill/AB45/2027",
     "changeHash": "95d210016bd75ec49b5e88dfa363f816",
     "stage": 1,
-    "prevStage": null,
-    "isNew": true,
-    "isUpdated": false
-  },
-  {
-    "number": "AB54",
-    "title": "Public utilities.",
-    "lastAction": "Introduced. To print.",
-    "lastActionDate": "2026-12-08",
-    "status": "1",
-    "url": "https://legiscan.com/CA/bill/AB54/2027",
-    "changeHash": "7cb7d689f3ece1490232938dcac9cace",
-    "stage": 0,
-    "prevStage": null,
-    "isNew": true,
-    "isUpdated": false
-  },
-  {
-    "number": "AB57",
-    "title": "Wildfire prevention: community wildfire preparedness strategy.",
-    "lastAction": "Introduced. To print.",
-    "lastActionDate": "2026-12-08",
-    "status": "1",
-    "url": "https://legiscan.com/CA/bill/AB57/2027",
-    "changeHash": "cf7ac0c5d829b65a0487b65ba5713d9c",
-    "stage": 0,
-    "prevStage": null,
-    "isNew": true,
+    "prevStage": 1,
+    "isNew": false,
     "isUpdated": false
   }
 ]

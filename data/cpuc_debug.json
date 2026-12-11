@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-10T04:55:28.829Z",
+  "ranAt": "2026-12-11T06:58:35.529Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -436,6 +436,8 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2005012#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2005012#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2005012#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635555531",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727541",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322480",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631508767",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620598659",
@@ -444,11 +446,27 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=614481350",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=613031046",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=612777782",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=611970655",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=610354199",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=610353765"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=611970655"
           ],
           "sampleRows": [
+            {
+              "type": "PETITION FOR MODIFICATION",
+              "cells": [
+                "December 02, 2026",
+                "PETITION FOR MODIFICATION",
+                "Shawn Yashar",
+                "Petition Of Shawn Yashar for Modification of Decision 25-12-003 (Rule 16.4)"
+              ]
+            },
+            {
+              "type": "MOTION",
+              "cells": [
+                "December 02, 2026",
+                "MOTION",
+                "Shawn Yashar",
+                "Motion for Expedited Consideration and Limited Interim Relief (Rule 11.1"
+              ]
+            },
             {
               "type": "MOTION",
               "cells": [
@@ -474,24 +492,6 @@
                 "DECISION",
                 "-",
                 "Decision D2609048 - Decision Closing Rulemaking 20-05-12. Rulemaking 20-05-12 is"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "September 08, 2026",
-                "COMMENTS",
-                "Southern California Edison Company",
-                "REPLY COMMENTS ON THE PROPOSED DECISION CLOSING RULEMAKING 20-05-012."
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "September 03, 2026",
-                "COMMENTS",
-                "California Solar & Storage Association",
-                "Comments of the California Solar & Storage Association on the Proposed Decision "
               ]
             }
           ],
@@ -520,6 +520,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634547970",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727532",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635319580",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634491770",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635510369",
@@ -528,8 +529,7 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297857",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634068520",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655933",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655932",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592820"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655932"
           ],
           "sampleRows": [
             {
@@ -539,6 +539,15 @@
                 "RULING",
                 "ALJ/FITCH/CPUC",
                 "Administrative Law Judge's Ruling Seeking Comments on Allocation of Decision 26-"
+              ]
+            },
+            {
+              "type": "EXPARTE",
+              "cells": [
+                "December 09, 2026",
+                "EXPARTE",
+                "CPUC / Julian Buchwalter / Advisor",
+                "Decisionmaker Notice of Ex Parte Communication"
               ]
             },
             {
@@ -566,15 +575,6 @@
                 "LAW & MOTION",
                 "3 Phases Renewables Inc.",
                 "Motion to File Under Seal Confidential Version of Semi-Annual and Mid-term Relia"
-              ]
-            },
-            {
-              "type": "COMPLIANCE  FILING",
-              "cells": [
-                "December 02, 2026",
-                "COMPLIANCE  FILING",
-                "3 Phases Renewables Inc.",
-                "[Public Version] Semi-Annual Mid-Term Reliability Procurement Report. Please Not"
               ]
             }
           ],
