@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-11T07:00:08.688Z",
+  "generatedAt": "2026-12-12T07:00:13.129Z",
   "totals": {
-    "developments": 364,
-    "high": 80,
+    "developments": 368,
+    "high": 75,
     "quantitative": 22,
     "topics": 6
   },
   "topicCounts": {
+    "Resource Adequacy / Planning": 216,
     "Energy Efficiency": 36,
-    "Resource Adequacy / Planning": 213,
     "Demand Flexibility": 17,
     "DER / Rates": 36,
-    "Building Decarbonization": 48,
-    "General / Cross-cutting": 14
+    "General / Cross-cutting": 15,
+    "Building Decarbonization": 48
   },
   "proceedingCounts": {
+    "R.25-06-019": 205,
     "R.25-04-010": 36,
-    "R.25-06-019": 202,
     "R.22-07-005": 17,
     "R.20-05-012": 22,
     "R.19-01-011": 47,
@@ -36,7 +36,7 @@
       "topic": "DER / Rates",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Modifies D.25-12-003 regarding electric rule 16.4, directly impacting grid interconnection and infrastructure cost policies for TEC's clients.",
+      "impact": "Modifies utility line extension rules under D.25-12-003, directly affecting building decarbonization and grid connection costs for our clients.",
       "aiEnriched": true,
       "firstSeen": "2026-12-11",
       "similar": 0
@@ -53,10 +53,10 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Impacts electric line extension subsidies on Tribal lands, affecting infrastructure costs and equity in utility service delivery.",
+      "impact": "Impacts utility line extension rules and equity in tribal electrification, directly affecting grid modernization and infrastructure funding.",
       "aiEnriched": true,
       "firstSeen": "2026-11-25",
-      "similar": 2
+      "similar": 0
     },
     {
       "source": "CPUC R.19-01-011",
@@ -70,7 +70,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Addresses electric line extension subsidies on Tribal lands, directly influencing utility infrastructure financing and equity.",
+      "impact": "Addresses electric line extension subsidies on tribal lands, shaping equitable grid access and infrastructure deployment policies.",
       "aiEnriched": true,
       "firstSeen": "2026-11-25",
       "similar": 0
@@ -87,7 +87,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Southern California Edison addresses Tribal land line extension subsidies, impacting infrastructure equity and grid expansion costs.",
+      "impact": "SCE's position on tribal land line extension subsidies influences utility capital allocation and equity frameworks.",
       "aiEnriched": true,
       "firstSeen": "2026-11-25",
       "similar": 0
@@ -104,26 +104,9 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Directly impacts clean energy financing and energy efficiency programs by seeking stakeholder input on GoGreen financing framework issues.",
+      "impact": "Directly impacts GoGreen financing programs, shaping future clean energy and energy efficiency financing opportunities for clients.",
       "aiEnriched": true,
       "firstSeen": "2026-11-20",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.19-01-011",
-      "agency": "CPUC",
-      "docket": "R.19-01-011",
-      "type": "Filing/Comments",
-      "headline": "Comments Of Southern California Edison Company (U 338-E) on Assigned Commissioner's Proposed Decision Addressing Electric Line Extension Subsidies on Tribal Lands",
-      "filedBy": "Southern California Edison Company",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630795082",
-      "date": "2026-11-19",
-      "topic": "Building Decarbonization",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "SCE's input on Tribal land line extension subsidies affects utility infrastructure planning, costs, and regulatory equity.",
-      "aiEnriched": true,
-      "firstSeen": "2026-11-19",
       "similar": 0
     },
     {
@@ -132,16 +115,16 @@
       "docket": "R.19-01-011",
       "type": "Filing/Comments",
       "headline": "Opening Comments on Proposed Decision",
-      "filedBy": "Sycuan Band of the Kumeyaay Nation",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547491",
+      "filedBy": "San Diego Gas & Electric Company",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630948793",
       "date": "2026-11-19",
       "topic": "Building Decarbonization",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Shapes CPUC policies on electric line extension subsidies for Tribal lands, impacting equitable infrastructure development.",
+      "impact": "These filings influence decisions on electric line extension subsidies for Tribal Lands, impacting equitable energy access and infrastructure development for TEC's clients.",
       "aiEnriched": true,
       "firstSeen": "2026-11-20",
-      "similar": 4
+      "similar": 2
     },
     {
       "source": "CPUC R.25-04-010",
@@ -278,6 +261,23 @@
       "aiEnriched": false,
       "firstSeen": "2026-09-16",
       "similar": 0
+    },
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Filing/Comments",
+      "headline": "COMMENTS OF SAN DIEGO GAS & ELECTRIC COMPANY (U 902-M)  ON DRAFT RESOLUTION E-5472.",
+      "filedBy": "San Diego Gas & Electric Company",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=618439673",
+      "date": "2026-09-14",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Building Decarbonization filing/comments from CPUC. Flagged high client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
+      "firstSeen": "2026-09-16",
+      "similar": 0
     }
   ],
   "quantitative": [
@@ -310,7 +310,7 @@
       "topic": "Demand Flexibility",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Grants intervenor compensation for past contributions; minor procedural relevance to TEC's regulatory tracking.",
+      "impact": "Routine intervenor compensation decision for Small Business Utility Advocates. Minimal direct impact on TEC client operations or regulatory strategy.",
       "aiEnriched": true,
       "firstSeen": "2026-12-08",
       "similar": 0
@@ -360,8 +360,8 @@
       "date": "2026-08-14",
       "topic": "DER / Rates",
       "dataType": "Quantitative",
-      "relevance": "Low",
-      "impact": "Outlines schedule and procedural rules for closing R.20-05-012, signaling the final phase of this regulatory proceeding.",
+      "relevance": "Medium",
+      "impact": "Sets procedural schedule for closing R.20-05-012, establishing deadlines to finalize proceedings governing utility line extensions and decarbonization.",
       "aiEnriched": true,
       "firstSeen": "2026-08-14",
       "similar": 0
@@ -496,7 +496,7 @@
       "topic": "Resource Adequacy / Planning",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Outlines procedural schedules and page limits for compensation filings in R.23-10-011, maintaining administrative oversight.",
+      "impact": "Outlines schedule and rules for intervenor compensation comments, maintaining standard proceeding administrative processes.",
       "firstSeen": "2026-07-04",
       "aiEnriched": true,
       "filedBy": "ALJ/CHIV/CPUC",
@@ -520,5 +520,5 @@
       "similar": 0
     }
   ],
-  "narrative": "Recent CPUC activity is led by the Energy Efficiency proceeding (R.25-04-010), featuring an ALJ ruling seeking comments on GoGreen Financing issues alongside Southern California Edison’s 2025 annual report amendments. In building decarbonization (R.19-01-011), extensive filings—including opening and reply comments, tribal consultation notes, and an email ruling adding Jamul Indian Village—focused on the Proposed Decision addressing electric line extension subsidies on Tribal lands, alongside refrigerant modification rules and utility responses. \n\nOn demand flexibility (R.22-07-005), a proposed decision addresses Small Business Utility Advocates intervenor compensation, setting opening comments (max 15 pages) for December 27, 2026, with replies due 5 days later. Additional updates include a Petition for Modification of Decision 25-12-003 regarding Rule 16.4 for DER/rates (R.20-05-012) and an ALJ ruling on LSE procurement responsibility allocation under Decision 26-02-057 for resource adequacy (R.25-06-019). Client attention is required for the R.22-07-005 comment deadline and ongoing GoGreen Financing developments in R.25-04-010."
+  "narrative": "In the energy efficiency proceeding (R.25-04-010), an ALJ ruling sought comments on GoGreen Financing issues, and Southern California Edison filed amendments to its 2025 Annual Report. New party status was granted to credit unions including Travis Credit Union and California Coast Credit Union. \n\nBuilding decarbonization developments in R.19-01-011 centered on a Proposed Decision addressing electric line extension subsidies on tribal lands, alongside rulings on high global warming potential refrigerants and tribal consultations. \n\nIn demand flexibility (R.22-07-005), a proposed decision on intervenor compensation set opening comments for December 27, 2026 (max 15 miles/15 pages), with reply comments due 5 days later. \n\nFinally, resource adequacy (R.25-06-019) saw a ruling on allocating procurement responsibilities, and DER rates (R.20-05-012) featured a petition modifying Rule 16.4. Client attention should focus on upcoming demand flexibility comment deadlines and ongoing GoGreen Financing developments."
 }

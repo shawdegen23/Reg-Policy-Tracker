@@ -2,15 +2,15 @@
   {
     "number": "AB76",
     "title": "Electricity.",
-    "lastAction": "Introduced. To print.",
-    "lastActionDate": "2026-12-10",
+    "lastAction": "From printer. May be heard in committee January 10.",
+    "lastActionDate": "2026-12-11",
     "status": "1",
     "url": "https://legiscan.com/CA/bill/AB76/2027",
-    "changeHash": "fa9945d1293ba70c6dcf72c8a131e513",
-    "stage": 0,
-    "prevStage": null,
-    "isNew": true,
-    "isUpdated": false
+    "changeHash": "4f4a9745b98e508b98815731f26a3116",
+    "stage": 1,
+    "prevStage": 0,
+    "isNew": false,
+    "isUpdated": true
   },
   {
     "number": "AB54",
@@ -21,9 +21,9 @@
     "url": "https://legiscan.com/CA/bill/AB54/2027",
     "changeHash": "5abba37959b3b39041de8acb892eeb4e",
     "stage": 1,
-    "prevStage": 0,
+    "prevStage": 1,
     "isNew": false,
-    "isUpdated": true
+    "isUpdated": false
   },
   {
     "number": "AB10",

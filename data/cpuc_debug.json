@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-11T06:58:35.529Z",
+  "ranAt": "2026-12-12T06:57:22.345Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -519,6 +519,9 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578589",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544158",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727564",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634547970",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727532",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635319580",
@@ -526,12 +529,36 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635510369",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634460207",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633691977",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297857",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634068520",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655933",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633655932"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297857"
           ],
           "sampleRows": [
+            {
+              "type": "RULING",
+              "cells": [
+                "December 11, 2026",
+                "RULING",
+                "ALJ/ FITCH/ CPUC",
+                "Administrative Law Judge's Ruling on Small Business Utility Advocates' Supplemen"
+              ]
+            },
+            {
+              "type": "MOTION",
+              "cells": [
+                "December 11, 2026",
+                "MOTION",
+                "ICE NGX",
+                "Motion of ICE NGX to Become a Party"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 11, 2026",
+                "COMMENTS",
+                "Environmental Defense Fund",
+                "Comments Of Environmental Defense Fund on the Administrative Law Judge's Ruling "
+              ]
+            },
             {
               "type": "RULING",
               "cells": [
@@ -548,33 +575,6 @@
                 "EXPARTE",
                 "CPUC / Julian Buchwalter / Advisor",
                 "Decisionmaker Notice of Ex Parte Communication"
-              ]
-            },
-            {
-              "type": "EXPARTE",
-              "cells": [
-                "December 08, 2026",
-                "EXPARTE",
-                "EDF power solutions",
-                "Notice of Ex Parte Communication"
-              ]
-            },
-            {
-              "type": "RULING",
-              "cells": [
-                "December 03, 2026",
-                "RULING",
-                "ALJ/ FITCH/ CPUC",
-                "Email Ruling Granting Motion for Party Status of Volt Energy, LLC"
-              ]
-            },
-            {
-              "type": "LAW & MOTION",
-              "cells": [
-                "December 02, 2026",
-                "LAW & MOTION",
-                "3 Phases Renewables Inc.",
-                "Motion to File Under Seal Confidential Version of Semi-Annual and Mid-term Relia"
               ]
             }
           ],
