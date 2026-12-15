@@ -1,29 +1,63 @@
 {
-  "generatedAt": "2026-12-12T07:00:13.129Z",
+  "generatedAt": "2026-12-15T11:14:45.709Z",
   "totals": {
-    "developments": 368,
-    "high": 75,
-    "quantitative": 22,
+    "developments": 374,
+    "high": 76,
+    "quantitative": 23,
     "topics": 6
   },
   "topicCounts": {
-    "Resource Adequacy / Planning": 216,
-    "Energy Efficiency": 36,
+    "Energy Efficiency": 37,
+    "Resource Adequacy / Planning": 219,
     "Demand Flexibility": 17,
+    "Building Decarbonization": 50,
     "DER / Rates": 36,
-    "General / Cross-cutting": 15,
-    "Building Decarbonization": 48
+    "General / Cross-cutting": 15
   },
   "proceedingCounts": {
-    "R.25-06-019": 205,
-    "R.25-04-010": 36,
+    "R.25-04-010": 37,
+    "R.25-06-019": 208,
     "R.22-07-005": 17,
+    "R.19-01-011": 49,
     "R.20-05-012": 22,
-    "R.19-01-011": 47,
     "R.20-08-020": 13,
     "R.23-10-011": 11
   },
   "highRelevance": [
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Decision",
+      "headline": "Decision D2612005 - Decision Addressing Electric Line Extendsion Subsidies On Tribal Lands. Rulemaking 19-01-011 remains open.",
+      "filedBy": "-",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635572693",
+      "date": "2026-12-03",
+      "topic": "Building Decarbonization",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Addresses electric line extension subsidies on tribal lands, directly impacting equity and infrastructure funding in these communities.",
+      "aiEnriched": true,
+      "firstSeen": "2026-12-15",
+      "similar": 0
+    },
+    {
+      "source": "CPUC R.20-05-012",
+      "agency": "CPUC",
+      "docket": "R.20-05-012",
+      "type": "Filing",
+      "headline": "MOTION FOR PARTY STATUS UNDER RULE 1.4",
+      "filedBy": "Shawn Yashar",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322480",
+      "date": "2026-12-02",
+      "topic": "DER / Rates",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Establishes formal party standing in a key CPUC proceeding, allowing TEC to advocate directly for client equity and grid priorities.",
+      "aiEnriched": true,
+      "firstSeen": "2026-12-04",
+      "similar": 0
+    },
     {
       "source": "CPUC R.20-05-012",
       "agency": "CPUC",
@@ -36,60 +70,9 @@
       "topic": "DER / Rates",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Modifies utility line extension rules under D.25-12-003, directly affecting building decarbonization and grid connection costs for our clients.",
+      "impact": "Affects electric rule interpretations impacting project interconnectivity, building decarbonization, and grid modernization for our clients.",
       "aiEnriched": true,
       "firstSeen": "2026-12-11",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.19-01-011",
-      "agency": "CPUC",
-      "docket": "R.19-01-011",
-      "type": "Filing/Comments",
-      "headline": "Reply Comments on Proposed Decision",
-      "filedBy": "San Diego Gas & Electric Company",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547572",
-      "date": "2026-11-24",
-      "topic": "Building Decarbonization",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Impacts utility line extension rules and equity in tribal electrification, directly affecting grid modernization and infrastructure funding.",
-      "aiEnriched": true,
-      "firstSeen": "2026-11-25",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.19-01-011",
-      "agency": "CPUC",
-      "docket": "R.19-01-011",
-      "type": "Filing/Comments",
-      "headline": "Pacific Gas and Electric Company's Reply Comments on Commissioner Houck's Proposed Decision Addressing Electric Line Extension Subsidies on Tribal Lands",
-      "filedBy": "PACIFIC GAS AND ELECTRIC COMPANY",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631591806",
-      "date": "2026-11-24",
-      "topic": "Building Decarbonization",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Addresses electric line extension subsidies on tribal lands, shaping equitable grid access and infrastructure deployment policies.",
-      "aiEnriched": true,
-      "firstSeen": "2026-11-25",
-      "similar": 0
-    },
-    {
-      "source": "CPUC R.19-01-011",
-      "agency": "CPUC",
-      "docket": "R.19-01-011",
-      "type": "Filing/Comments",
-      "headline": "Reply Comments of Southern California Edison Company on Assigned Commissioner's Proposed Decision Addressing Electric Line Extension Subsidies on Tribal Lands",
-      "filedBy": "Southern California Edison Company",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547569",
-      "date": "2026-11-24",
-      "topic": "Building Decarbonization",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "SCE's position on tribal land line extension subsidies influences utility capital allocation and equity frameworks.",
-      "aiEnriched": true,
-      "firstSeen": "2026-11-25",
       "similar": 0
     },
     {
@@ -229,6 +212,23 @@
       "similar": 0
     },
     {
+      "source": "CPUC R.20-05-012",
+      "agency": "CPUC",
+      "docket": "R.20-05-012",
+      "type": "Decision",
+      "headline": "Decision D2609048 - Decision Closing Rulemaking 20-05-12. Rulemaking 20-05-12 is closed.",
+      "filedBy": "-",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620598659",
+      "date": "2026-09-17",
+      "topic": "DER / Rates",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Closes Rulemaking 20-05-12, ending this specific proceeding and shifting focus to implementation or successor venues.",
+      "aiEnriched": true,
+      "firstSeen": "2026-09-30",
+      "similar": 0
+    },
+    {
       "source": "CPUC R.19-01-011",
       "agency": "CPUC",
       "docket": "R.19-01-011",
@@ -310,9 +310,26 @@
       "topic": "Demand Flexibility",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Routine intervenor compensation decision for Small Business Utility Advocates. Minimal direct impact on TEC client operations or regulatory strategy.",
+      "impact": "Routine CPUC intervenor compensation award for Small Business Utility Advocates. Minimal direct impact on TEC client programs or operations.",
       "aiEnriched": true,
       "firstSeen": "2026-12-08",
+      "similar": 0
+    },
+    {
+      "source": "CPUC R.19-01-011",
+      "agency": "CPUC",
+      "docket": "R.19-01-011",
+      "type": "Decision",
+      "headline": "Decision D2612012 - Order Extending Statutory Deadline. This decision extends the statutory deadline in this proceeding until March 31, 2027.",
+      "filedBy": "-",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635331021",
+      "date": "2026-12-03",
+      "topic": "Building Decarbonization",
+      "dataType": "Quantitative",
+      "relevance": "Low",
+      "impact": "Extends the proceeding's statutory deadline to March 31, 2027, maintaining active regulatory oversight and timelines.",
+      "aiEnriched": true,
+      "firstSeen": "2026-12-15",
       "similar": 0
     },
     {
@@ -360,8 +377,8 @@
       "date": "2026-08-14",
       "topic": "DER / Rates",
       "dataType": "Quantitative",
-      "relevance": "Medium",
-      "impact": "Sets procedural schedule for closing R.20-05-012, establishing deadlines to finalize proceedings governing utility line extensions and decarbonization.",
+      "relevance": "High",
+      "impact": "Establishes timelines for comments on closing R.20-05-12, defining the final advocacy window for this key proceeding.",
       "aiEnriched": true,
       "firstSeen": "2026-08-14",
       "similar": 0
@@ -496,7 +513,7 @@
       "topic": "Resource Adequacy / Planning",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Outlines schedule and rules for intervenor compensation comments, maintaining standard proceeding administrative processes.",
+      "impact": "Outlines procedural deadlines for intervenor compensation filings, supporting equity advocate participation in CPUC proceedings.",
       "firstSeen": "2026-07-04",
       "aiEnriched": true,
       "filedBy": "ALJ/CHIV/CPUC",
@@ -520,5 +537,5 @@
       "similar": 0
     }
   ],
-  "narrative": "In the energy efficiency proceeding (R.25-04-010), an ALJ ruling sought comments on GoGreen Financing issues, and Southern California Edison filed amendments to its 2025 Annual Report. New party status was granted to credit unions including Travis Credit Union and California Coast Credit Union. \n\nBuilding decarbonization developments in R.19-01-011 centered on a Proposed Decision addressing electric line extension subsidies on tribal lands, alongside rulings on high global warming potential refrigerants and tribal consultations. \n\nIn demand flexibility (R.22-07-005), a proposed decision on intervenor compensation set opening comments for December 27, 2026 (max 15 miles/15 pages), with reply comments due 5 days later. \n\nFinally, resource adequacy (R.25-06-019) saw a ruling on allocating procurement responsibilities, and DER rates (R.20-05-012) featured a petition modifying Rule 16.4. Client attention should focus on upcoming demand flexibility comment deadlines and ongoing GoGreen Financing developments."
+  "narrative": "In the Energy Efficiency proceeding (R.25-04-010), activity centers on GoGreen Financing issues following an ALJ ruling, Southern California Edison’s 2025 annual report amendments, and new credit union party status filings. Client attention is needed here to monitor financing structures. \n\nUnder Building Decarbonization (R.19-01-011), Decision D.26-12-005 addressed electric line extension subsidies on tribal lands, and D.26-12-012 extended the proceeding’s statutory deadline to March 31, 2027. \n\nIn Demand Flexibility (R.22-07-005), a proposed decision on intervenor compensation sets a December 27, 2026 deadline for opening comments (max 15 pages) and reply comments five days later. \n\nFinally, Resource Adequacy proceeding R.25-06-019 issued a ruling on allocating Decision 26-02-057 procurement responsibilities among load-serving entities, while DER proceeding R.20-05-012 was officially closed by D.26-09-048."
 }

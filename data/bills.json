@@ -8,9 +8,9 @@
     "url": "https://legiscan.com/CA/bill/AB76/2027",
     "changeHash": "4f4a9745b98e508b98815731f26a3116",
     "stage": 1,
-    "prevStage": 0,
+    "prevStage": 1,
     "isNew": false,
-    "isUpdated": true
+    "isUpdated": false
   },
   {
     "number": "AB54",

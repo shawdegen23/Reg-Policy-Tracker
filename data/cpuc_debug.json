@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-12T06:57:22.345Z",
+  "ranAt": "2026-12-15T11:12:27.271Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -21,6 +21,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636013026",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322550",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322536",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297867",
@@ -30,10 +31,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632188650",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330973",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=621929429",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=620720776"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=621929429"
           ],
           "sampleRows": [
+            {
+              "type": "MOTION",
+              "cells": [
+                "December 14, 2026",
+                "MOTION",
+                "Sustento Group, LLC",
+                "Motion for Party Status of Sustento Group, LLC"
+              ]
+            },
             {
               "type": "RULING",
               "cells": [
@@ -69,15 +78,6 @@
                 "National Energy Improvement Fund",
                 "Motion for Party Status of National Energy Improvement Fund, LLC"
               ]
-            },
-            {
-              "type": "MOTION",
-              "cells": [
-                "December 04, 2026",
-                "MOTION",
-                "NuWave Energy Solutions, LLC",
-                "Motion for Party Status of NuWave Energy Solutions, LLC"
-              ]
             }
           ],
           "docLinks": 100
@@ -104,6 +104,8 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635331021",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635572693",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547572",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631591806",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631556142",
@@ -112,11 +114,27 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630795082",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547491",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630798122",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630948793",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631508704",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630923249"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630948793"
           ],
           "sampleRows": [
+            {
+              "type": "DECISION",
+              "cells": [
+                "December 03, 2026",
+                "DECISION",
+                "-",
+                "Decision D2612012 - Order Extending Statutory Deadline. This decision extends th"
+              ]
+            },
+            {
+              "type": "DECISION",
+              "cells": [
+                "December 03, 2026",
+                "DECISION",
+                "-",
+                "Decision D2612005 - Decision Addressing Electric Line Extendsion Subsidies On Tr"
+              ]
+            },
             {
               "type": "COMMENTS",
               "cells": [
@@ -142,24 +160,6 @@
                 "COMMENTS",
                 "Southern California Tribal Chairmen''s Association (SCTCA)",
                 "Reply Comments on Proposed Decision"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "November 24, 2026",
-                "COMMENTS",
-                "Small Business Utility Advocates",
-                "Reply Comments on Proposed Decision"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "November 24, 2026",
-                "COMMENTS",
-                "Southern California Edison Company",
-                "Reply Comments of Southern California Edison Company on Assigned Commissioner's "
               ]
             }
           ],
@@ -519,6 +519,9 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578617",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544178",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557900",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578589",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544158",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727564",
@@ -526,12 +529,36 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727532",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635319580",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634491770",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635510369",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634460207",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633691977",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297857"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635510369"
           ],
           "sampleRows": [
+            {
+              "type": "NOTICE",
+              "cells": [
+                "December 14, 2026",
+                "NOTICE",
+                "XGS Energy, Inc",
+                "Notice of Ex Parte Communication"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 14, 2026",
+                "COMMENTS",
+                "L. Jan Reid",
+                "Opening Comments on Pacific Gas and Electric Company's Bundled Procurement Plan"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 14, 2026",
+                "COMMENTS",
+                "Pacific Gas and Electric Company",
+                "Opening Comments in Response to ALJ Ruling Requesting Comment on Investor-Owned "
+              ]
+            },
             {
               "type": "RULING",
               "cells": [
@@ -548,33 +575,6 @@
                 "MOTION",
                 "ICE NGX",
                 "Motion of ICE NGX to Become a Party"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 11, 2026",
-                "COMMENTS",
-                "Environmental Defense Fund",
-                "Comments Of Environmental Defense Fund on the Administrative Law Judge's Ruling "
-              ]
-            },
-            {
-              "type": "RULING",
-              "cells": [
-                "December 09, 2026",
-                "RULING",
-                "ALJ/FITCH/CPUC",
-                "Administrative Law Judge's Ruling Seeking Comments on Allocation of Decision 26-"
-              ]
-            },
-            {
-              "type": "EXPARTE",
-              "cells": [
-                "December 09, 2026",
-                "EXPARTE",
-                "CPUC / Julian Buchwalter / Advisor",
-                "Decisionmaker Notice of Ex Parte Communication"
               ]
             }
           ],
