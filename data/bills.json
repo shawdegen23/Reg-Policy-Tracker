@@ -1,5 +1,18 @@
 [
   {
+    "number": "AB93",
+    "title": "Natural gas: appliances.",
+    "lastAction": "Introduced. To print.",
+    "lastActionDate": "2026-12-15",
+    "status": "1",
+    "url": "https://legiscan.com/CA/bill/AB93/2027",
+    "changeHash": "baffc51f5da62871dc33f844f186de67",
+    "stage": 0,
+    "prevStage": null,
+    "isNew": true,
+    "isUpdated": false
+  },
+  {
     "number": "AB76",
     "title": "Electricity.",
     "lastAction": "From printer. May be heard in committee January 10.",

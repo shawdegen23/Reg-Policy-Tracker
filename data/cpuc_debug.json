@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-15T11:12:27.271Z",
+  "ranAt": "2026-12-16T06:54:55.948Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -521,15 +521,15 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578617",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544178",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578643",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578636",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635555595",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557907",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557900",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578589",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544158",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727564",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634547970",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727532",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635319580",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634491770",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635510369"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635555596",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727613",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557908",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578589"
           ],
           "sampleRows": [
             {
@@ -551,30 +551,30 @@
               ]
             },
             {
+              "type": "LAW & MOTION",
+              "cells": [
+                "December 14, 2026",
+                "LAW & MOTION",
+                "Cal Advocates/M/Miley/CPUC",
+                "Motion to File Under Seal Comments on ALJ Ruling Requesting Comment on the Inves"
+              ]
+            },
+            {
               "type": "COMMENTS",
               "cells": [
                 "December 14, 2026",
                 "COMMENTS",
-                "Pacific Gas and Electric Company",
-                "Opening Comments in Response to ALJ Ruling Requesting Comment on Investor-Owned "
+                "American Clean Power - California",
+                "Opening Comments in Response to ALJ Ruling Requesting Comments on the Investor-O"
               ]
             },
             {
-              "type": "RULING",
+              "type": "COMMENTS",
               "cells": [
-                "December 11, 2026",
-                "RULING",
-                "ALJ/ FITCH/ CPUC",
-                "Administrative Law Judge's Ruling on Small Business Utility Advocates' Supplemen"
-              ]
-            },
-            {
-              "type": "MOTION",
-              "cells": [
-                "December 11, 2026",
-                "MOTION",
-                "ICE NGX",
-                "Motion of ICE NGX to Become a Party"
+                "December 14, 2026",
+                "COMMENTS",
+                "Alliance for Retail Energy Markets",
+                "Opening Comments on ALJ Ruling Requesting Comment on the Investor-Owned Utilitie"
               ]
             }
           ],
