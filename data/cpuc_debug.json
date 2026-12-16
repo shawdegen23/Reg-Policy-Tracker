@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-16T06:54:55.948Z",
+  "ranAt": "2026-12-16T22:04:55.552Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -21,6 +21,8 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985426",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986744",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636013026",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322550",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322536",
@@ -29,11 +31,27 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322533",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886277",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632188650",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=629330973",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=621929429"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327"
           ],
           "sampleRows": [
+            {
+              "type": "MOTION",
+              "cells": [
+                "December 16, 2026",
+                "MOTION",
+                "Verdant Commercial Capital, LLC",
+                "Motion for Party Status of Verdant Commercial Capital, LLC"
+              ]
+            },
+            {
+              "type": "RULING",
+              "cells": [
+                "December 15, 2026",
+                "RULING",
+                "ALJ/KAO/CPUC",
+                "Email Ruling Granting Motion for Party Status of Sustento Group, LLC"
+              ]
+            },
             {
               "type": "MOTION",
               "cells": [
@@ -59,24 +77,6 @@
                 "RULING",
                 "ALJ/FITCH/CPUC",
                 "Email Ruling Granting Two Motions for Party Status"
-              ]
-            },
-            {
-              "type": "MOTION",
-              "cells": [
-                "December 07, 2026",
-                "MOTION",
-                "California Coalition for Community Investment",
-                "Motion for Party Status of California Coalition for Community Investment"
-              ]
-            },
-            {
-              "type": "MOTION",
-              "cells": [
-                "December 07, 2026",
-                "MOTION",
-                "National Energy Improvement Fund",
-                "Motion for Party Status of National Energy Improvement Fund, LLC"
               ]
             }
           ],
@@ -519,19 +519,37 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985412",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986728",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578617",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986619",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544178",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986622",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578643",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578636",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635555595",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557907",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557900",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635555596",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727613",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557908",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578589"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557900"
           ],
           "sampleRows": [
+            {
+              "type": "LAW & MOTION",
+              "cells": [
+                "December 15, 2026",
+                "LAW & MOTION",
+                "Pacific Gas and Electric Company",
+                "Motion for Leave to File Under Seal Confidential Materials for Amendment to Comp"
+              ]
+            },
+            {
+              "type": "AMENDMENT",
+              "cells": [
+                "December 15, 2026",
+                "AMENDMENT",
+                "Pacific Gas and Electric Company",
+                "Public Version] Amendment to Compliance Filing on the Status of Procurement Requ"
+              ]
+            },
             {
               "type": "NOTICE",
               "cells": [
@@ -546,35 +564,17 @@
               "cells": [
                 "December 14, 2026",
                 "COMMENTS",
+                "Southern California Edison Company",
+                "[Public Version] Opening Comments on ALJ Ruling on the Investor-Owned Utilities'"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 14, 2026",
+                "COMMENTS",
                 "L. Jan Reid",
                 "Opening Comments on Pacific Gas and Electric Company's Bundled Procurement Plan"
-              ]
-            },
-            {
-              "type": "LAW & MOTION",
-              "cells": [
-                "December 14, 2026",
-                "LAW & MOTION",
-                "Cal Advocates/M/Miley/CPUC",
-                "Motion to File Under Seal Comments on ALJ Ruling Requesting Comment on the Inves"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 14, 2026",
-                "COMMENTS",
-                "American Clean Power - California",
-                "Opening Comments in Response to ALJ Ruling Requesting Comments on the Investor-O"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 14, 2026",
-                "COMMENTS",
-                "Alliance for Retail Energy Markets",
-                "Opening Comments on ALJ Ruling Requesting Comment on the Investor-Owned Utilitie"
               ]
             }
           ],

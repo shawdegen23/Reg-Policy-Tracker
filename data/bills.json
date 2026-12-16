@@ -8,8 +8,8 @@
     "url": "https://legiscan.com/CA/bill/AB93/2027",
     "changeHash": "baffc51f5da62871dc33f844f186de67",
     "stage": 0,
-    "prevStage": null,
-    "isNew": true,
+    "prevStage": 0,
+    "isNew": false,
     "isUpdated": false
   },
   {
