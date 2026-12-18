@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-17T18:51:07.546Z",
+  "ranAt": "2026-12-18T01:15:31.222Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -21,6 +21,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985668",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985426",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986744",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636013026",
@@ -30,10 +31,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634286138",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322533",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886277",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632188650",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632188650"
           ],
           "sampleRows": [
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 16, 2026",
+                "COMMENTS",
+                "California Coast Credit Union",
+                "Opening Comments of California Coast Credit Union on the Administrative Law Judg"
+              ]
+            },
             {
               "type": "MOTION",
               "cells": [
@@ -68,15 +77,6 @@
                 "RULING",
                 "ALJ/KAO/CPUC,ALJ/FITCH/CPUC",
                 "Email Ruling Granting Motion for Party Status of NuWave Energy Solutions, LLC"
-              ]
-            },
-            {
-              "type": "RULING",
-              "cells": [
-                "December 08, 2026",
-                "RULING",
-                "ALJ/FITCH/CPUC",
-                "Email Ruling Granting Two Motions for Party Status"
               ]
             }
           ],
