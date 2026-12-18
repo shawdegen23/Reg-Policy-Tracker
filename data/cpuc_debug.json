@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-18T01:15:31.222Z",
+  "ranAt": "2026-12-18T18:39:54.419Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -501,7 +501,7 @@
     },
     {
       "docket": "R.25-06-019",
-      "docLinks": 100,
+      "docLinks": 99,
       "attempts": [
         {
           "tab": "docs",
@@ -519,19 +519,55 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985878",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636987750",
+            "http://www.cpuc.ca.gov/orderadocument/",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986670",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985879",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985412",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986728",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578617",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986619",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544178",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986622",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578643",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578636",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635555595",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557907",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635557900"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986622"
           ],
           "sampleRows": [
+            {
+              "type": "MOTION",
+              "cells": [
+                "December 17, 2026",
+                "MOTION",
+                "Pacific Gas and Electric Company",
+                "Motion for Clarification Regarding Treatment of Local Resource Adequacy Central "
+              ]
+            },
+            {
+              "type": "NOTICE",
+              "cells": [
+                "December 16, 2026",
+                "NOTICE",
+                "XGS Energy, Inc",
+                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc. is granted "
+              ]
+            },
+            {
+              "type": "NOTICE",
+              "cells": [
+                "December 16, 2026",
+                "NOTICE",
+                "XGS Energy, Inc",
+                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc. is granted "
+              ]
+            },
+            {
+              "type": "NOTICE",
+              "cells": [
+                "December 16, 2026",
+                "NOTICE",
+                "XGS Energy, Inc",
+                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc. is granted "
+              ]
+            },
             {
               "type": "LAW & MOTION",
               "cells": [
@@ -540,45 +576,9 @@
                 "Pacific Gas and Electric Company",
                 "Motion for Leave to File Under Seal Confidential Materials for Amendment to Comp"
               ]
-            },
-            {
-              "type": "AMENDMENT",
-              "cells": [
-                "December 15, 2026",
-                "AMENDMENT",
-                "Pacific Gas and Electric Company",
-                "Public Version] Amendment to Compliance Filing on the Status of Procurement Requ"
-              ]
-            },
-            {
-              "type": "NOTICE",
-              "cells": [
-                "December 14, 2026",
-                "NOTICE",
-                "XGS Energy, Inc",
-                "Notice of Ex Parte Communication"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 14, 2026",
-                "COMMENTS",
-                "Southern California Edison Company",
-                "[Public Version] Opening Comments on ALJ Ruling on the Investor-Owned Utilities'"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 14, 2026",
-                "COMMENTS",
-                "L. Jan Reid",
-                "Opening Comments on Pacific Gas and Electric Company's Bundled Procurement Plan"
-              ]
             }
           ],
-          "docLinks": 100
+          "docLinks": 99
         }
       ]
     }
