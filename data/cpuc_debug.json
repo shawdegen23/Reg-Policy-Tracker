@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-18T18:39:54.419Z",
+  "ranAt": "2026-12-19T01:02:02.310Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -501,7 +501,7 @@
     },
     {
       "docket": "R.25-06-019",
-      "docLinks": 99,
+      "docLinks": 100,
       "attempts": [
         {
           "tab": "docs",
@@ -521,8 +521,8 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985878",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636987750",
-            "http://www.cpuc.ca.gov/orderadocument/",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986670",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985574",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985879",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985412",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986728",
@@ -565,20 +565,20 @@
                 "December 16, 2026",
                 "NOTICE",
                 "XGS Energy, Inc",
-                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc. is granted "
+                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc is granted a"
               ]
             },
             {
-              "type": "LAW & MOTION",
+              "type": "NOTICE",
               "cells": [
-                "December 15, 2026",
-                "LAW & MOTION",
-                "Pacific Gas and Electric Company",
-                "Motion for Leave to File Under Seal Confidential Materials for Amendment to Comp"
+                "December 16, 2026",
+                "NOTICE",
+                "XGS Energy, Inc",
+                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc. is granted "
               ]
             }
           ],
-          "docLinks": 99
+          "docLinks": 100
         }
       ]
     }
