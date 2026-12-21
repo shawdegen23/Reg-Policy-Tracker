@@ -1,5 +1,18 @@
 [
   {
+    "number": "AB234",
+    "title": "GO-Biz: California Nuclear Energy Task Force.",
+    "lastAction": "Introduced. To print.",
+    "lastActionDate": "2026-12-18",
+    "status": "1",
+    "url": "https://legiscan.com/CA/bill/AB234/2027",
+    "changeHash": "16bb3a6c635abe2af008fe299485dc40",
+    "stage": 0,
+    "prevStage": null,
+    "isNew": true,
+    "isUpdated": false
+  },
+  {
     "number": "AB93",
     "title": "Natural gas: appliances.",
     "lastAction": "From printer. May be heard in committee January 15.",
