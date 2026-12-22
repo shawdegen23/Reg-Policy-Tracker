@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-21T21:57:27.351Z",
+  "ranAt": "2026-12-22T03:10:28.358Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -21,6 +21,8 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986711",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985603",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985484",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985668",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985426",
@@ -29,11 +31,27 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322550",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322536",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297867",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634286138",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322533",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=633886277"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634286138"
           ],
           "sampleRows": [
+            {
+              "type": "RULING",
+              "cells": [
+                "December 21, 2026",
+                "RULING",
+                "ALJ/KAO/CPUC",
+                "Email Ruling Granting Motion for Party Status of Verdant Commercial Capital, LLC"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 18, 2026",
+                "COMMENTS",
+                "Teresa Centeno Kim,Robyn Harris,Travis Credit Union",
+                "Opening Comments of Travis Credit Union on the Administrative Law Judge's Ruling"
+              ]
+            },
             {
               "type": "COMMENTS",
               "cells": [
@@ -59,24 +77,6 @@
                 "MOTION",
                 "Verdant Commercial Capital, LLC",
                 "Motion for Party Status of Verdant Commercial Capital, LLC"
-              ]
-            },
-            {
-              "type": "RULING",
-              "cells": [
-                "December 15, 2026",
-                "RULING",
-                "ALJ/KAO/CPUC",
-                "Email Ruling Granting Motion for Party Status of Sustento Group, LLC"
-              ]
-            },
-            {
-              "type": "MOTION",
-              "cells": [
-                "December 14, 2026",
-                "MOTION",
-                "Sustento Group, LLC",
-                "Motion for Party Status of Sustento Group, LLC"
               ]
             }
           ],
