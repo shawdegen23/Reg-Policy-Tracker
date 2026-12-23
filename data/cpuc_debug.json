@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-23T01:58:27.190Z",
+  "ranAt": "2026-12-23T19:47:29.953Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -22,16 +22,16 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638288294",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636987814",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985395",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638311123",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638237077",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638237173",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638237186",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638288300",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985724",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986711",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985603",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985509",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985484",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985668",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985426",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986744"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638237187",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636987806"
           ],
           "sampleRows": [
             {
@@ -48,35 +48,35 @@
               "cells": [
                 "December 22, 2026",
                 "COMMENTS",
+                "Cal Advocates/EINHORN/CPUC",
+                "Opening Comments on ALJ Ruling Seeking Comments on GoGreen Financing Issues"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 22, 2026",
+                "COMMENTS",
+                "NuWave Energy Solutions, LLC",
+                "Opening Comments on ALJ Ruling Seeking Comments on GoGreen Financing Issues"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 22, 2026",
+                "COMMENTS",
+                "Small Business Utility Advocates",
+                "Opening Comments on ALJ Ruling Seeking Comments on GoGreen Financing Issues"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 22, 2026",
+                "COMMENTS",
                 "Southern California Regional Energy Network",
                 "Opening Comments of the Southern California Regional Energy Network on the ALJ R"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 22, 2026",
-                "COMMENTS",
-                "Verdant Commercial Capital, LLC",
-                "Opening Comments of Verdant Commercial Capital on GoGreen Financing Reauthorizat"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 22, 2026",
-                "COMMENTS",
-                "USC Credit Union",
-                "Opening Comments of USC Credit Union on the Administrative Law Judge's Ruling Se"
-              ]
-            },
-            {
-              "type": "RULING",
-              "cells": [
-                "December 21, 2026",
-                "RULING",
-                "ALJ/KAO/CPUC",
-                "Email Ruling Granting Motion for Party Status of Verdant Commercial Capital, LLC"
               ]
             }
           ],

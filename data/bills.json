@@ -2,15 +2,15 @@
   {
     "number": "AB234",
     "title": "GO-Biz: California Nuclear Energy Task Force.",
-    "lastAction": "Introduced. To print.",
-    "lastActionDate": "2026-12-18",
+    "lastAction": "From printer. May be heard in committee January 18.",
+    "lastActionDate": "2026-12-19",
     "status": "1",
     "url": "https://legiscan.com/CA/bill/AB234/2027",
-    "changeHash": "16bb3a6c635abe2af008fe299485dc40",
-    "stage": 0,
+    "changeHash": "a1ee05f3a9697ed539036b94063d09c0",
+    "stage": 1,
     "prevStage": 0,
     "isNew": false,
-    "isUpdated": false
+    "isUpdated": true
   },
   {
     "number": "AB93",
