@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "type": "Opening Comments",
-    "description": "Comments in response to ALJ's Ruling seeking comments on GoGreen Financing Issues and associated materials.",
-    "docket": "R.25-04-010",
-    "headline": "Administrative Law Judge's Ruling Seeking Comments on GoGreen Financing Issues",
-    "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327",
-    "agency": "CPUC"
-  },
-  {
     "date": "2026-12-27",
     "type": "Opening Comments",
     "description": "Opening Comments on the proposed decision, not to exceed 15 pages.",
@@ -42,6 +33,15 @@
     "docket": "R.25-04-010",
     "headline": "Administrative Law Judge's Ruling Seeking Comments on GoGreen Financing Issues",
     "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631559327",
+    "agency": "CPUC"
+  },
+  {
+    "date": "2027-02-05",
+    "type": "Reply Comments",
+    "description": "Bundled Procurement Plans Reply Comments extended due date",
+    "docket": "R.25-06-019",
+    "headline": "Email Ruling Granting the Joint Rule 11.6 Request to Extend the Bundled Procurement Plans Reply Comments to February 5, 2027",
+    "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985390",
     "agency": "CPUC"
   },
   {

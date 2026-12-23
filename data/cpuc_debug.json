@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-22T20:16:46.887Z",
+  "ranAt": "2026-12-23T01:58:27.190Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -21,19 +21,55 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638288294",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638237077",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638237173",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985724",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986711",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985603",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985509",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985484",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985668",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985426",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986744",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636013026",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322550",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634322536",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=634297867"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986744"
           ],
           "sampleRows": [
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 22, 2026",
+                "COMMENTS",
+                "CENTER FOR ACCESSIBLE TECHNOLOGY",
+                "Center for Accessible Technology's Comments on GoGreen Financing Issues"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 22, 2026",
+                "COMMENTS",
+                "Southern California Regional Energy Network",
+                "Opening Comments of the Southern California Regional Energy Network on the ALJ R"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 22, 2026",
+                "COMMENTS",
+                "Verdant Commercial Capital, LLC",
+                "Opening Comments of Verdant Commercial Capital on GoGreen Financing Reauthorizat"
+              ]
+            },
+            {
+              "type": "COMMENTS",
+              "cells": [
+                "December 22, 2026",
+                "COMMENTS",
+                "USC Credit Union",
+                "Opening Comments of USC Credit Union on the Administrative Law Judge's Ruling Se"
+              ]
+            },
             {
               "type": "RULING",
               "cells": [
@@ -41,42 +77,6 @@
                 "RULING",
                 "ALJ/KAO/CPUC",
                 "Email Ruling Granting Motion for Party Status of Verdant Commercial Capital, LLC"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 18, 2026",
-                "COMMENTS",
-                "Teresa Centeno Kim,Robyn Harris,Travis Credit Union",
-                "Opening Comments of Travis Credit Union on the Administrative Law Judge's Ruling"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 18, 2026",
-                "COMMENTS",
-                "U.S. Green Building Council California",
-                "Opening Comments of U.S. Green Building Council California to Ruling Seeking Par"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 17, 2026",
-                "COMMENTS",
-                "California Coalition for Community Investment",
-                "Opening Comments on GoGreen Financing Reauthorization"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 16, 2026",
-                "COMMENTS",
-                "California Coast Credit Union",
-                "Opening Comments of California Coast Credit Union on the Administrative Law Judg"
               ]
             }
           ],
@@ -519,6 +519,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985390",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985878",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636987750",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986670",
@@ -528,10 +529,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986728",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578617",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986619",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544178",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986622"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544178"
           ],
           "sampleRows": [
+            {
+              "type": "RULING",
+              "cells": [
+                "December 22, 2026",
+                "RULING",
+                "ALJ/RIZZO/CPUC",
+                "Email Ruling Granting the Joint Rule 11.6 Request to Extend the Bundled Procurem"
+              ]
+            },
             {
               "type": "MOTION",
               "cells": [
@@ -566,15 +575,6 @@
                 "NOTICE",
                 "XGS Energy, Inc",
                 "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc is granted a"
-              ]
-            },
-            {
-              "type": "NOTICE",
-              "cells": [
-                "December 16, 2026",
-                "NOTICE",
-                "XGS Energy, Inc",
-                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc. is granted "
               ]
             }
           ],
