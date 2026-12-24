@@ -8,9 +8,9 @@
     "url": "https://legiscan.com/CA/bill/AB234/2027",
     "changeHash": "a1ee05f3a9697ed539036b94063d09c0",
     "stage": 1,
-    "prevStage": 0,
+    "prevStage": 1,
     "isNew": false,
-    "isUpdated": true
+    "isUpdated": false
   },
   {
     "number": "AB93",

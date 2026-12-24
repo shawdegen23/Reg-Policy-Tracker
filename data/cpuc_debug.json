@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-23T19:47:29.953Z",
+  "ranAt": "2026-12-24T02:17:20.817Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -21,6 +21,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2504010#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638263235",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638288294",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636987814",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985395",
@@ -30,10 +31,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638237186",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638288300",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985724",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638237187",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636987806"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638237187"
           ],
           "sampleRows": [
+            {
+              "type": "COMPLIANCE  FILING",
+              "cells": [
+                "December 23, 2026",
+                "COMPLIANCE  FILING",
+                "Southern California Gas Company",
+                "Compliance Filing of Southern California Gas Company's (U 904 G) Pursuant to Ord"
+              ]
+            },
             {
               "type": "COMMENTS",
               "cells": [
@@ -68,15 +77,6 @@
                 "COMMENTS",
                 "Small Business Utility Advocates",
                 "Opening Comments on ALJ Ruling Seeking Comments on GoGreen Financing Issues"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "December 22, 2026",
-                "COMMENTS",
-                "Southern California Regional Energy Network",
-                "Opening Comments of the Southern California Regional Energy Network on the ALJ R"
               ]
             }
           ],
