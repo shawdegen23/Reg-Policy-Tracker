@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-24T19:48:34.212Z",
+  "ranAt": "2026-12-25T02:12:44.990Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -104,6 +104,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=637206980",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635331021",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635572693",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547572",
@@ -113,10 +114,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547569",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630795082",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547491",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630798122",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630948793"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630798122"
           ],
           "sampleRows": [
+            {
+              "type": "DECISION",
+              "cells": [
+                "December 17, 2026",
+                "DECISION",
+                "-",
+                "Decision D2612046 - Decision Granting Compensation To California Environmental J"
+              ]
+            },
             {
               "type": "DECISION",
               "cells": [
@@ -151,15 +160,6 @@
                 "COMMENTS",
                 "PACIFIC GAS AND ELECTRIC COMPANY",
                 "Pacific Gas and Electric Company's Reply Comments on Commissioner Houck's Propos"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "November 24, 2026",
-                "COMMENTS",
-                "Southern California Tribal Chairmen''s Association (SCTCA)",
-                "Reply Comments on Proposed Decision"
               ]
             }
           ],
