@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-26T02:03:18.293Z",
+  "ranAt": "2026-12-28T23:40:36.006Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -520,6 +520,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985390",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638453467",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985878",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636987750",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986670",
@@ -528,8 +529,7 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985412",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986728",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578617",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986619",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635544178"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986619"
           ],
           "sampleRows": [
             {
@@ -539,6 +539,15 @@
                 "RULING",
                 "ALJ/RIZZO/CPUC",
                 "Email Ruling Granting the Joint Rule 11.6 Request to Extend the Bundled Procurem"
+              ]
+            },
+            {
+              "type": "AMENDMENT",
+              "cells": [
+                "December 18, 2026",
+                "AMENDMENT",
+                "CALIFORNIA COMMUNITY CHOICE ASSOCIATION",
+                "Amended Appendix C of Opening Comments in Response to ALJ Ruling Requesting Comm"
               ]
             },
             {
@@ -566,15 +575,6 @@
                 "NOTICE",
                 "XGS Energy, Inc",
                 "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc. is granted "
-              ]
-            },
-            {
-              "type": "NOTICE",
-              "cells": [
-                "December 16, 2026",
-                "NOTICE",
-                "XGS Energy, Inc",
-                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc is granted a"
               ]
             }
           ],

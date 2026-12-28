@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-26T02:04:24.407Z",
+  "generatedAt": "2026-12-28T23:41:50.433Z",
   "totals": {
-    "developments": 407,
+    "developments": 409,
     "high": 86,
     "quantitative": 23,
     "topics": 6
   },
   "topicCounts": {
     "Energy Efficiency": 54,
-    "Resource Adequacy / Planning": 234,
+    "Resource Adequacy / Planning": 235,
     "Building Decarbonization": 51,
     "Demand Flexibility": 17,
     "DER / Rates": 36,
-    "General / Cross-cutting": 15
+    "General / Cross-cutting": 16
   },
   "proceedingCounts": {
     "R.25-04-010": 54,
-    "R.25-06-019": 223,
+    "R.25-06-019": 224,
     "R.19-01-011": 50,
     "R.22-07-005": 17,
     "R.20-05-012": 22,
@@ -53,7 +53,7 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "SoCalREN's input directly shapes regional energy efficiency and building decarbonization program funding and delivery.",
+      "impact": "SoCalREN input on GoGreen financing informs regional program strategies for building decarbonization and energy efficiency.",
       "aiEnriched": true,
       "firstSeen": "2026-12-23",
       "similar": 0
@@ -64,16 +64,16 @@
       "docket": "R.25-04-010",
       "type": "Filing/Comments",
       "headline": "Opening Comments on ALJ Ruling Seeking Comments on GoGreen Financing Issues",
-      "filedBy": "Cal Advocates/EINHORN/CPUC",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636987814",
+      "filedBy": "San Diego Gas & Electric Company",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638288300",
       "date": "2026-12-22",
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Informs the future structure of GoGreen financing, directly impacting building decarbonization and energy efficiency funding.",
+      "impact": "Informs the future structure of GoGreen financing, impacting building decarbonization and energy efficiency program funding and implementation strategies.",
       "aiEnriched": true,
       "firstSeen": "2026-12-23",
-      "similar": 4
+      "similar": 0
     },
     {
       "source": "CPUC R.25-04-010",
@@ -138,7 +138,7 @@
       "topic": "DER / Rates",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Modifies electric rule 16.4 guidelines, directly impacting grid connection costs and standards for TEC's infrastructure projects.",
+      "impact": "Directly impacts grid modernization and interconnection rules for our clients by modifying existing CPUC Rule 16.4 policy.",
       "aiEnriched": true,
       "firstSeen": "2026-12-11",
       "similar": 0
@@ -240,7 +240,7 @@
       "topic": "DER / Rates",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Tracks clean energy deployment and equity metrics in disadvantaged communities, directly impacting TEC's equity and green tariff initiatives.",
+      "impact": "Tracks DAC Green Tariff deployment progress, directly impacting equity and clean energy access goals for disadvantaged communities.",
       "aiEnriched": true,
       "firstSeen": "2026-10-28",
       "similar": 0
@@ -257,7 +257,7 @@
       "topic": "Demand Flexibility",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Ex parte meeting with Sierra Club and ACEEE regarding efficiency and building decarbonization policies in R.22-07-005.",
+      "impact": "Ex parte notice showing energy efficiency and environmental groups met with CPUC leadership regarding building decarbonization and efficiency policies.",
       "aiEnriched": true,
       "firstSeen": "2026-10-23",
       "similar": 0
@@ -274,7 +274,7 @@
       "topic": "Demand Flexibility",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Vehicle-Grid Integration Council ex parte communication highlights ongoing demand flexibility and EV integration discussions.",
+      "impact": "Ex parte notice from the Vehicle-Grid Integration Council engaging CPUC leadership on demand flexibility and EV grid integration rules.",
       "aiEnriched": true,
       "firstSeen": "2026-10-23",
       "similar": 0
@@ -310,7 +310,7 @@
       "topic": "Demand Flexibility",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Routine intervenor compensation decision for Small Business Utility Advocates. Low direct impact on TEC client operations.",
+      "impact": "Routine CPUC intervenor compensation award for small business advocacy. Has minimal direct impact on TEC's programmatic work.",
       "aiEnriched": true,
       "firstSeen": "2026-12-08",
       "similar": 0
@@ -327,7 +327,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Extends the proceeding deadline, signaling ongoing administrative work on related energy rules.",
+      "impact": "Extends the proceeding's timeline, ensuring ongoing regulatory oversight and policy development continuity.",
       "aiEnriched": true,
       "firstSeen": "2026-12-15",
       "similar": 0
@@ -377,8 +377,8 @@
       "date": "2026-08-14",
       "topic": "DER / Rates",
       "dataType": "Quantitative",
-      "relevance": "Medium",
-      "impact": "Sets procedural schedules for closing Rulemaking 20-05-12, defining deadlines for stakeholder input on final grid and infrastructure rules.",
+      "relevance": "High",
+      "impact": "Sets procedural timelines for wrapping up R.20-05-012, impacting stakeholder strategy on grid modernization and DER integration.",
       "aiEnriched": true,
       "firstSeen": "2026-08-14",
       "similar": 0
@@ -513,7 +513,7 @@
       "topic": "Resource Adequacy / Planning",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Sets procedural deadlines for intervenor compensation comments, maintaining administrative processes for the closed rulemaking.",
+      "impact": "Procedural notice setting comment deadlines for intervenor compensation; no direct impact on energy programs.",
       "firstSeen": "2026-07-04",
       "aiEnriched": true,
       "filedBy": "ALJ/CHIV/CPUC",
@@ -537,5 +537,5 @@
       "similar": 0
     }
   ],
-  "narrative": "In the Energy Efficiency proceeding (R.25-04-010), extensive stakeholder activity focused on the ALJ ruling seeking comments on GoGreen Financing reauthorization and program issues, featuring filings from SoCalREN, USGBC California, and other parties alongside SoCalGas compliance filings and SCE program report amendments. \n\nUnder Building Decarbonization (R.19-01-011), a recent decision extended the statutory deadline to March 31, 2027, following earlier proposed decisions and comments addressing electric line extension subsidies on Tribal lands. In Demand Flexibility (R.22-07-005), a proposed decision on intervenor compensation set opening comments due December 27, 2026 (max 15 pages), with reply comments due 5 days later. Additional updates include resource adequacy procurement allocation comments and a Rule 16.4 modification petition. \n\nClients should closely monitor the GoGreen Financing reauthorization track in R.25-04-010 for impacts on financing programs and equity initiatives."
+  "narrative": "In the Energy Efficiency proceeding (R.25-04-010), recent activity centers on GoGreen financing reauthorization, with opening comments filed by the Southern California Regional Energy Network, U.S. Green Building Council California (which also gained party status), and others. SoCalGas submitted compliance filings under D.23-02-002, and Southern California Edison amended its 2025 annual report. \n\nIn building decarbonization and grid planning, R.19-01-011's statutory deadline was extended to March 31, 2027, following proposed decisions on electric line extension subsidies for tribal lands. Meanwhile, an ALJ ruling in R.25-06-019 addressed load-serving entity procurement responsibilities under Decision 26-02-057. \n\nRegarding demand flexibility (R.22-07-005), a proposed decision on intervenor compensation sets a 15-page opening comment deadline for December 27, 2026, with replies due five days later. Client attention should focus on tracking GoGreen financing developments in the efficiency docket and managing the upcoming intervenor compensation comment deadline."
 }

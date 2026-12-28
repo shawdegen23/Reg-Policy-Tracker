@@ -27,7 +27,7 @@
     "topic": "Energy Efficiency",
     "dataType": "Qualitative",
     "relevance": "Medium",
-    "impact": "Addresses equity concerns in clean energy financing, shaping how low-income customers access decarbonization programs.",
+    "impact": "Stakeholder input on GoGreen financing directly shapes equity and access in clean energy building upgrades.",
     "aiEnriched": true,
     "firstSeen": "2026-12-23"
   },
@@ -43,7 +43,7 @@
     "topic": "Energy Efficiency",
     "dataType": "Qualitative",
     "relevance": "High",
-    "impact": "SoCalREN's input directly shapes regional energy efficiency and building decarbonization program funding and delivery.",
+    "impact": "SoCalREN input on GoGreen financing informs regional program strategies for building decarbonization and energy efficiency.",
     "aiEnriched": true,
     "firstSeen": "2026-12-23"
   },
@@ -59,7 +59,7 @@
     "topic": "Energy Efficiency",
     "dataType": "Qualitative",
     "relevance": "Medium",
-    "impact": "Commercial financing perspectives influence capital availability for energy efficiency and decarbonization projects.",
+    "impact": "Commercial financing perspectives on GoGreen reauthorization impact capital availability for energy efficiency projects.",
     "aiEnriched": true,
     "firstSeen": "2026-12-23"
   },
@@ -106,8 +106,8 @@
     "date": "2026-12-22",
     "topic": "Energy Efficiency",
     "dataType": "Qualitative",
-    "relevance": "High",
-    "impact": "Informs the future structure of GoGreen financing, directly impacting building decarbonization and energy efficiency funding.",
+    "relevance": "Medium",
+    "impact": "Comments on GoGreen financing issues help shape program design for energy efficiency and decarbonization investments.",
     "aiEnriched": true,
     "firstSeen": "2026-12-23"
   },
@@ -122,8 +122,8 @@
     "date": "2026-12-22",
     "topic": "Energy Efficiency",
     "dataType": "Qualitative",
-    "relevance": "High",
-    "impact": "Informs the future structure of GoGreen financing, directly impacting building decarbonization and energy efficiency funding.",
+    "relevance": "Medium",
+    "impact": "Comments on GoGreen financing issues help shape program design for energy efficiency and decarbonization investments.",
     "aiEnriched": true,
     "firstSeen": "2026-12-23"
   },
@@ -138,8 +138,8 @@
     "date": "2026-12-22",
     "topic": "Energy Efficiency",
     "dataType": "Qualitative",
-    "relevance": "High",
-    "impact": "Informs the future structure of GoGreen financing, directly impacting building decarbonization and energy efficiency funding.",
+    "relevance": "Medium",
+    "impact": "Comments on GoGreen financing issues help shape program design for energy efficiency and decarbonization investments.",
     "aiEnriched": true,
     "firstSeen": "2026-12-23"
   },
@@ -154,8 +154,8 @@
     "date": "2026-12-22",
     "topic": "Energy Efficiency",
     "dataType": "Qualitative",
-    "relevance": "High",
-    "impact": "Informs the future structure of GoGreen financing, directly impacting building decarbonization and energy efficiency funding.",
+    "relevance": "Medium",
+    "impact": "Comments on GoGreen financing issues help shape program design for energy efficiency and decarbonization investments.",
     "aiEnriched": true,
     "firstSeen": "2026-12-23"
   },
@@ -228,6 +228,22 @@
     "agency": "CPUC",
     "docket": "R.25-06-019",
     "type": "Filing",
+    "headline": "Amended Appendix C of Opening Comments in Response to ALJ Ruling Requesting Comment on the Investor-Owned Utilities' Bundled Procurement Plans, Proceeding Schedule, and Notice of Workshop",
+    "filedBy": "CALIFORNIA COMMUNITY CHOICE ASSOCIATION",
+    "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638453467",
+    "date": "2026-12-18",
+    "topic": "Resource Adequacy / Planning",
+    "dataType": "Qualitative",
+    "relevance": "Medium",
+    "impact": "Resource Adequacy / Planning filing from CPUC. Flagged medium client relevance; confirm against the docket and add Director-facing framing.",
+    "aiEnriched": false,
+    "firstSeen": "2026-12-28"
+  },
+  {
+    "source": "CPUC R.25-06-019",
+    "agency": "CPUC",
+    "docket": "R.25-06-019",
+    "type": "Filing",
     "headline": "Motion for Clarification Regarding Treatment of Local Resource Adequacy Central Procurement Entity Procurement for Compliance with Decision 26-02-057",
     "filedBy": "Pacific Gas and Electric Company",
     "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985878",
@@ -267,7 +283,7 @@
     "topic": "Building Decarbonization",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Grants intervenor compensation for environmental justice advocacy, affirming equity priorities in CPUC proceedings.",
+    "impact": "Awards intervenor compensation to CEJA, reflecting ongoing equity and environmental justice participation costs in CPUC proceedings.",
     "aiEnriched": true,
     "firstSeen": "2026-12-25"
   },
@@ -763,7 +779,7 @@
     "topic": "Demand Flexibility",
     "dataType": "Quantitative",
     "relevance": "Low",
-    "impact": "Routine intervenor compensation decision for Small Business Utility Advocates. Low direct impact on TEC client operations.",
+    "impact": "Routine CPUC intervenor compensation award for small business advocacy. Has minimal direct impact on TEC's programmatic work.",
     "aiEnriched": true,
     "firstSeen": "2026-12-08"
   },
@@ -811,7 +827,7 @@
     "topic": "Building Decarbonization",
     "dataType": "Quantitative",
     "relevance": "Low",
-    "impact": "Extends the proceeding deadline, signaling ongoing administrative work on related energy rules.",
+    "impact": "Extends the proceeding's timeline, ensuring ongoing regulatory oversight and policy development continuity.",
     "aiEnriched": true,
     "firstSeen": "2026-12-15"
   },
@@ -827,7 +843,7 @@
     "topic": "Building Decarbonization",
     "dataType": "Qualitative",
     "relevance": "Medium",
-    "impact": "Updates electric line extension rules on tribal lands, impacting infrastructure funding and equity.",
+    "impact": "Updates electric line extension subsidies on Tribal lands, directly affecting infrastructure access and equity initiatives.",
     "aiEnriched": true,
     "firstSeen": "2026-12-15"
   },
@@ -843,7 +859,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Establishes formal party status to engage in ongoing rule modifications affecting grid modernization and distributed energy resources.",
+    "impact": "Establishes formal standing in an active grid modernization proceeding, ensuring client interests in energy infrastructure are represented.",
     "aiEnriched": true,
     "firstSeen": "2026-12-04"
   },
@@ -891,7 +907,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "High",
-    "impact": "Modifies electric rule 16.4 guidelines, directly impacting grid connection costs and standards for TEC's infrastructure projects.",
+    "impact": "Directly impacts grid modernization and interconnection rules for our clients by modifying existing CPUC Rule 16.4 policy.",
     "aiEnriched": true,
     "firstSeen": "2026-12-11"
   },
@@ -907,7 +923,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "Medium",
-    "impact": "Seeks immediate interim relief on interconnection rules, potentially accelerating project timelines for building and grid updates.",
+    "impact": "Expedited relief requests in Rule 16.4 proceedings can alter near-term interconnection timelines and grid access for client projects.",
     "aiEnriched": true,
     "firstSeen": "2026-12-11"
   },
@@ -1183,6 +1199,21 @@
     "firstSeen": "2026-12-12"
   },
   {
+    "source": "CEC",
+    "agency": "CEC",
+    "docket": "",
+    "type": "Notice",
+    "headline": "Year in Review: 26 Clean Energy Highlights of 2026",
+    "url": "https://www.energy.ca.gov/news/2026-12/year-review-26-clean-energy-highlights-2026",
+    "date": "2026-12-01",
+    "topic": "General / Cross-cutting",
+    "dataType": "Qualitative",
+    "relevance": "Low",
+    "impact": "General / Cross-cutting notice from CEC. Flagged low client relevance; confirm against the docket and add Director-facing framing.",
+    "aiEnriched": false,
+    "firstSeen": "2026-12-28"
+  },
+  {
     "source": "CPUC R.25-04-010",
     "agency": "CPUC",
     "docket": "R.25-04-010",
@@ -1242,7 +1273,7 @@
     "topic": "Building Decarbonization",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Parties submit final positions on the proposed decision, shaping the final policy adoption.",
+    "impact": "Informs the final framework for electric line extension policies and subsidy structures under review.",
     "aiEnriched": true,
     "firstSeen": "2026-11-25"
   },
@@ -1258,7 +1289,7 @@
     "topic": "Building Decarbonization",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "PG&E provides input on tribal land line extension subsidies, influencing utility infrastructure policy.",
+    "impact": "Provides utility perspective on electric line extension subsidies for Tribal lands, influencing implementation details.",
     "aiEnriched": true,
     "firstSeen": "2026-11-25"
   },
@@ -1274,7 +1305,7 @@
     "topic": "Building Decarbonization",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Stakeholders provide final feedback on the proposed decision, shaping the policy outcome.",
+    "impact": "Contributes stakeholder viewpoints to shape the final Commission decision on line extension subsidies.",
     "aiEnriched": true,
     "firstSeen": "2026-11-25"
   },
@@ -1290,7 +1321,7 @@
     "topic": "Building Decarbonization",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "SCE comments on tribal land line extension subsidies, informing utility infrastructure rules.",
+    "impact": "Outlines SCE's positions regarding electric line extension subsidies on Tribal lands, impacting utility obligations.",
     "aiEnriched": true,
     "firstSeen": "2026-11-25"
   },
@@ -1306,7 +1337,7 @@
     "topic": "Building Decarbonization",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Stakeholder reply comments contribute to the final shaping of pending regulatory decisions.",
+    "impact": "Refines stakeholder positions on proposed equity and infrastructure rules for Tribal lands.",
     "aiEnriched": true,
     "firstSeen": "2026-12-01"
   },
@@ -1321,8 +1352,8 @@
     "date": "2026-11-23",
     "topic": "DER / Rates",
     "dataType": "Qualitative",
-    "relevance": "Low",
-    "impact": "Involves intervenor compensation for past advocacy, supporting non-profit operational funding for equity and energy efficiency policy work.",
+    "relevance": "Medium",
+    "impact": "Recovers advocacy costs related to building decarbonization and grid modernization, supporting ongoing participation in CPUC proceedings.",
     "aiEnriched": true,
     "firstSeen": "2026-11-24"
   },
@@ -1802,7 +1833,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "High",
-    "impact": "Tracks clean energy deployment and equity metrics in disadvantaged communities, directly impacting TEC's equity and green tariff initiatives.",
+    "impact": "Tracks DAC Green Tariff deployment progress, directly impacting equity and clean energy access goals for disadvantaged communities.",
     "aiEnriched": true,
     "firstSeen": "2026-10-28"
   },
@@ -1866,7 +1897,7 @@
     "topic": "Demand Flexibility",
     "dataType": "Qualitative",
     "relevance": "Medium",
-    "impact": "SDG&E ex parte communication in R.22-07-005. Signals utility engagement on active grid modernization or equity proceedings.",
+    "impact": "Ex parte notice showing SDG&E engaged with CPUC leadership on proceeding R.22-07-005, signaling utility positioning on active regulatory rules.",
     "aiEnriched": true,
     "firstSeen": "2026-10-23"
   },
@@ -1882,7 +1913,7 @@
     "topic": "Demand Flexibility",
     "dataType": "Qualitative",
     "relevance": "High",
-    "impact": "Ex parte meeting with Sierra Club and ACEEE regarding efficiency and building decarbonization policies in R.22-07-005.",
+    "impact": "Ex parte notice showing energy efficiency and environmental groups met with CPUC leadership regarding building decarbonization and efficiency policies.",
     "aiEnriched": true,
     "firstSeen": "2026-10-23"
   },
@@ -1898,7 +1929,7 @@
     "topic": "Demand Flexibility",
     "dataType": "Qualitative",
     "relevance": "Medium",
-    "impact": "Public Advocates Office ex parte communication in R.22-07-005 regarding regulatory compliance and ratepayer equity.",
+    "impact": "Ex parte notice involving the Public Advocates Office and CPUC leadership regarding R.22-07-005 implementation and ratepayer impacts.",
     "aiEnriched": true,
     "firstSeen": "2026-10-23"
   },
@@ -1914,7 +1945,7 @@
     "topic": "Demand Flexibility",
     "dataType": "Qualitative",
     "relevance": "High",
-    "impact": "Vehicle-Grid Integration Council ex parte communication highlights ongoing demand flexibility and EV integration discussions.",
+    "impact": "Ex parte notice from the Vehicle-Grid Integration Council engaging CPUC leadership on demand flexibility and EV grid integration rules.",
     "aiEnriched": true,
     "firstSeen": "2026-10-23"
   },
@@ -3401,7 +3432,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "High",
-    "impact": "Formally closes Rulemaking 20-05-12, ending active policy consideration under this proceeding and shifting focus to implementation or new dockets.",
+    "impact": "Marks the formal conclusion of R.20-05-012, ending this specific proceeding and shifting focus to implementation or successor proceedings.",
     "aiEnriched": true,
     "firstSeen": "2026-09-30"
   },
@@ -3577,7 +3608,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "Medium",
-    "impact": "Provides final stakeholder positions on closing the rulemaking, shaping the transition of pending grid modernization and infrastructure issues.",
+    "impact": "Shapes the final closure terms of a major grid modernization and DER rulemaking affecting our clients.",
     "aiEnriched": true,
     "firstSeen": "2026-09-09"
   },
@@ -3593,7 +3624,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "Medium",
-    "impact": "Reflects solar and storage industry concerns regarding the closure of Rulemaking 20-05-12 and future distributed energy resource policies.",
+    "impact": "Reflects industry positions on closing the rulemaking, influencing how distributed energy resources integrate under current rules.",
     "aiEnriched": true,
     "firstSeen": "2026-09-03"
   },
@@ -3960,7 +3991,7 @@
     "topic": "Resource Adequacy / Planning",
     "dataType": "Qualitative",
     "relevance": "Medium",
-    "impact": "Challenges prior rulings in R.23-10-011, potentially shifting framework rules affecting our equity, grid, or decarbonization work.",
+    "impact": "Rehearing requests challenge prior CPUC rulings, potentially altering compliance requirements and policy trajectories for our clients.",
     "aiEnriched": true,
     "firstSeen": "2026-08-24"
   },
@@ -4072,7 +4103,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Relates to legal cost recovery for judicial review of a CPUC decision, offering minor direct relevance to TEC's programmatic work.",
+    "impact": "Administrative intervenor compensation filing regarding past judicial review; lacks direct impact on current technical proceedings.",
     "aiEnriched": true,
     "firstSeen": "2026-08-14"
   },
@@ -4087,8 +4118,8 @@
     "date": "2026-08-14",
     "topic": "DER / Rates",
     "dataType": "Quantitative",
-    "relevance": "Medium",
-    "impact": "Sets procedural schedules for closing Rulemaking 20-05-12, defining deadlines for stakeholder input on final grid and infrastructure rules.",
+    "relevance": "High",
+    "impact": "Sets procedural timelines for wrapping up R.20-05-012, impacting stakeholder strategy on grid modernization and DER integration.",
     "aiEnriched": true,
     "firstSeen": "2026-08-14"
   },
@@ -4248,7 +4279,7 @@
     "topic": "Resource Adequacy / Planning",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Awards intervenor compensation, reflecting ongoing legal and equity stakeholder costs in R.23-10-011 proceedings.",
+    "impact": "Routine intervenor compensation award recognizing environmental justice contributions; no direct operational impact on TEC clients.",
     "aiEnriched": true,
     "firstSeen": "2026-08-24"
   },
@@ -4584,7 +4615,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Reflects an administrative community choice aggregator name change, with minimal impact on TEC's core operational or policy focus.",
+    "impact": "Administrative notice of a CCA name change from Peninsula Clean Energy to Westlight Energy; no direct programmatic impact.",
     "aiEnriched": true,
     "firstSeen": "2026-08-07"
   },
@@ -4680,7 +4711,7 @@
     "topic": "Demand Flexibility",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Standard ex parte notice logged for proceeding R.22-07-005. Monitor for stakeholder advocacy alignment with TEC priorities.",
+    "impact": "Standard notice of ex parte communication filed in proceeding R.22-07-005, indicating ongoing stakeholder engagement with decision-makers.",
     "aiEnriched": true,
     "firstSeen": "2026-07-30"
   },
@@ -4695,8 +4726,8 @@
     "date": "2026-07-30",
     "topic": "DER / Rates",
     "dataType": "Qualitative",
-    "relevance": "Medium",
-    "impact": "Provides quarterly data on disadvantaged communities green tariff programs, supporting TEC's equity and community clean energy tracking.",
+    "relevance": "High",
+    "impact": "Monitors DAC Green Tariff program enrollment and execution, supporting equity and clean energy deployment in priority communities.",
     "aiEnriched": true,
     "firstSeen": "2026-07-30"
   },
@@ -5048,7 +5079,7 @@
     "topic": "Resource Adequacy / Planning",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Finalizes intervenor compensation and formally closes Rulemaking R.23-10-011, concluding this specific proceeding lifecycle.",
+    "impact": "Closes Rulemaking 23-10-011 and grants intervenor compensation, concluding this specific proceeding without new policy mandates.",
     "aiEnriched": true,
     "firstSeen": "2026-07-23"
   },
@@ -5303,8 +5334,8 @@
     "date": "2026-07-02",
     "topic": "Demand Flexibility",
     "dataType": "Qualitative",
-    "relevance": "Low",
-    "impact": "Intervenor compensation for Center for Accessible Technology regarding equity and implementation processes.",
+    "relevance": "Medium",
+    "impact": "CPUC decision awarding compensation for equity-focused advocacy on microgrids and resilience, aligning with equity and community resilience goals.",
     "aiEnriched": true,
     "firstSeen": "2026-07-14"
   },
@@ -5511,7 +5542,7 @@
     "topic": "Resource Adequacy / Planning",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Provides stakeholder positions on pending proposed decisions within R.23-10-011, indicating key areas of regulatory contention.",
+    "impact": "Stakeholder comments on a proposed decision; helps shape final CPUC rules affecting our regulatory compliance landscape.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "The Protect Our Communities Foundation"
@@ -5543,7 +5574,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Corrects an administrative error in a closed proceeding, holding no direct operational or policy impact for TEC's clients.",
+    "impact": "Corrects a prior error in a closed CPUC rulemaking; no ongoing regulatory or programmatic impact for clients.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "-"
@@ -5591,7 +5622,7 @@
     "topic": "Resource Adequacy / Planning",
     "dataType": "Quantitative",
     "relevance": "Low",
-    "impact": "Sets procedural deadlines for intervenor compensation comments, maintaining administrative processes for the closed rulemaking.",
+    "impact": "Procedural notice setting comment deadlines for intervenor compensation; no direct impact on energy programs.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "ALJ/CHIV/CPUC"
@@ -5654,8 +5685,8 @@
     "date": "2026-05-15",
     "topic": "Demand Flexibility",
     "dataType": "Qualitative",
-    "relevance": "Low",
-    "impact": "Application for rehearing of a CPUC decision in R.22-07-005. May signal legal disputes impacting proceeding trajectory.",
+    "relevance": "Medium",
+    "impact": "Application for rehearing challenges a recent CPUC decision in R.22-07-005, signaling potential legal shifts in underlying regulatory frameworks.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "UTILITY CONSUMERS' ACTION NETWORK"
@@ -5764,8 +5795,8 @@
     "date": "2026-04-29",
     "topic": "DER / Rates",
     "dataType": "Qualitative",
-    "relevance": "Medium",
-    "impact": "Submits routine DAC Green Tariff compliance data, informing equity and renewable energy access metrics relevant to TEC.",
+    "relevance": "High",
+    "impact": "Provides operational data on the Disadvantaged Communities Green Tariff, directly informing equity and clean energy program strategies.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "San Jose Clean Energy"
@@ -5909,7 +5940,7 @@
     "topic": "Resource Adequacy / Planning",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Reassigns the proceeding, potentially shifting administrative oversight and judicial priorities for remaining procedural items.",
+    "impact": "Internal CPUC reassignment of proceeding oversight; has no direct impact on client operations or regulatory strategy.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "CALJ/Cooke/CPUC"
@@ -6099,8 +6130,8 @@
     "date": "2026-01-30",
     "topic": "DER / Rates",
     "dataType": "Qualitative",
-    "relevance": "Medium",
-    "impact": "Reports on disadvantaged communities green tariff deployment, supporting equity analysis in clean energy program delivery.",
+    "relevance": "High",
+    "impact": "Provides historical deployment data for the DAC Green Tariff program, supporting equity and clean energy access evaluations.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "San Jose Clean Energy"
@@ -6176,7 +6207,7 @@
     "topic": "DER / Rates",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Logs stakeholder ex parte communications in a closed rulemaking, providing minimal actionable intelligence for TEC's core priorities.",
+    "impact": "Standard administrative notice of ex parte communication in a closed proceeding; no direct impact on technical initiatives.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "California Solar & Storage Association"
@@ -6208,7 +6239,7 @@
     "topic": "Resource Adequacy / Planning",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Denies rehearing and closes R.23-10-011, confirming the finality of prior decisions regarding the rulemaking scope.",
+    "impact": "Denies rehearing and formally closes the rulemaking, finalizing the existing regulatory framework without new mandates.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "-"
@@ -6240,7 +6271,7 @@
     "topic": "Resource Adequacy / Planning",
     "dataType": "Qualitative",
     "relevance": "Low",
-    "impact": "Provides supplementary details for an intervenor compensation request, supporting stakeholder cost recovery in the proceeding.",
+    "impact": "Administrative supplement regarding intervenor compensation filings; no impact on our energy efficiency or decarbonization work.",
     "firstSeen": "2026-07-04",
     "aiEnriched": true,
     "filedBy": "The Protect Our Communities Foundation"
