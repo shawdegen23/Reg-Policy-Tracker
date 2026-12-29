@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-28T23:40:36.006Z",
+  "ranAt": "2026-12-29T21:04:48.331Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -104,6 +104,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R1901011#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638474478",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=637206980",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635331021",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635572693",
@@ -113,10 +114,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=632592741",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547569",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630795082",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547491",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=630798122"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=631547491"
           ],
           "sampleRows": [
+            {
+              "type": "PROPOSED DECISION",
+              "cells": [
+                "December 29, 2026",
+                "PROPOSED DECISION",
+                "CMMR/ DARCIE L. HOUCK/ CPUC",
+                "Proposed Decision Adopting a Building Decarbonization Action Plan and Resolving "
+              ]
+            },
             {
               "type": "DECISION",
               "cells": [
@@ -151,15 +160,6 @@
                 "COMMENTS",
                 "San Diego Gas & Electric Company",
                 "Reply Comments on Proposed Decision"
-              ]
-            },
-            {
-              "type": "COMMENTS",
-              "cells": [
-                "November 24, 2026",
-                "COMMENTS",
-                "PACIFIC GAS AND ELECTRIC COMPANY",
-                "Pacific Gas and Electric Company's Reply Comments on Commissioner Houck's Propos"
               ]
             }
           ],
@@ -519,6 +519,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638311163",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985390",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638453467",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985878",
@@ -528,10 +529,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985879",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985412",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986728",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578617",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986619"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578617"
           ],
           "sampleRows": [
+            {
+              "type": "RULING",
+              "cells": [
+                "December 22, 2026",
+                "RULING",
+                "ALJ/RIZZO/CPUC",
+                "Ruling Granting Motion for Party Status of ICE NGX"
+              ]
+            },
             {
               "type": "RULING",
               "cells": [
@@ -557,15 +566,6 @@
                 "MOTION",
                 "Pacific Gas and Electric Company",
                 "Motion for Clarification Regarding Treatment of Local Resource Adequacy Central "
-              ]
-            },
-            {
-              "type": "NOTICE",
-              "cells": [
-                "December 16, 2026",
-                "NOTICE",
-                "XGS Energy, Inc",
-                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc. is granted "
               ]
             },
             {

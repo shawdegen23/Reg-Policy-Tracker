@@ -27,6 +27,15 @@
     "agency": "CPUC"
   },
   {
+    "date": "2027-02-04",
+    "type": "Hearing",
+    "description": "Earliest date the proposed decision may be heard at the Commission's Business Meeting",
+    "docket": "R.19-01-011",
+    "headline": "Proposed Decision Adopting a Building Decarbonization Action Plan and Resolving Phase 4 Issue. Opening Comments, which shall not exceed 15 pages, are due on January 18, 2026. Reply Comments, which shall not exceed 5 pages, are due 5 days after the last day for filing Opening Comments.",
+    "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638474478",
+    "agency": "CPUC"
+  },
+  {
     "date": "2027-02-05",
     "type": "Reply Comments",
     "description": "Bundled Procurement Plans Reply Comments extended due date",
