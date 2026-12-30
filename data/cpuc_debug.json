@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-29T21:04:48.331Z",
+  "ranAt": "2026-12-30T02:28:27.706Z",
   "dockets": [
     {
       "docket": "R.25-04-010",
@@ -519,6 +519,7 @@
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
             "https://apps.cpuc.ca.gov/apex/f?p=401:57:0::NO:RP,57,RIR:P5_PROCEEDING_SELECT:R2506019#",
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638288359",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638311163",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985390",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638453467",
@@ -528,10 +529,18 @@
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985574",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985879",
             "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636985412",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986728",
-            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635578617"
+            "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=636986728"
           ],
           "sampleRows": [
+            {
+              "type": "EXPARTE",
+              "cells": [
+                "December 29, 2026",
+                "EXPARTE",
+                "CPUC/COMMR/Baker",
+                "Decisionmaker Notice of Ex Parte Communication"
+              ]
+            },
             {
               "type": "RULING",
               "cells": [
@@ -566,15 +575,6 @@
                 "MOTION",
                 "Pacific Gas and Electric Company",
                 "Motion for Clarification Regarding Treatment of Local Resource Adequacy Central "
-              ]
-            },
-            {
-              "type": "NOTICE",
-              "cells": [
-                "December 16, 2026",
-                "NOTICE",
-                "XGS Energy, Inc",
-                "Three-Day Advance Notice of Ex Parte Communication. XGS Energy, Inc. is granted "
               ]
             }
           ],
