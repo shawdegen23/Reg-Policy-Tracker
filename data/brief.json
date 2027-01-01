@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T20:48:53.576Z",
+  "generatedAt": "2027-01-01T02:30:54.303Z",
   "totals": {
-    "developments": 412,
-    "high": 89,
-    "quantitative": 24,
+    "developments": 413,
+    "high": 88,
+    "quantitative": 25,
     "topics": 6
   },
   "topicCounts": {
+    "Resource Adequacy / Planning": 238,
     "Building Decarbonization": 52,
-    "Resource Adequacy / Planning": 237,
     "Energy Efficiency": 54,
     "Demand Flexibility": 17,
     "DER / Rates": 36,
     "General / Cross-cutting": 16
   },
   "proceedingCounts": {
+    "R.25-06-019": 227,
     "R.19-01-011": 51,
-    "R.25-06-019": 226,
     "R.25-04-010": 54,
     "R.22-07-005": 17,
     "R.20-05-012": 22,
@@ -36,7 +36,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Quantitative",
       "relevance": "High",
-      "impact": "Shapes long-term building decarbonization strategies and sets comment deadlines, directly impacting our clients' clean energy and efficiency initiatives.",
+      "impact": "Sets California's building decarbonization roadmap and rules, directly impacting our efficiency and electrification programs and client compliance strategies.",
       "aiEnriched": true,
       "firstSeen": "2026-12-29",
       "similar": 0
@@ -53,7 +53,7 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "SoCalGas compliance filing under D.23-02-002 impacts gas utility operations, building decarbonization strategies, and energy efficiency program execution for our clients.",
+      "impact": "SoCalGas compliance filing impacts gas utility programs, building decarbonization strategies, and regulatory compliance timelines relevant to TEC clients.",
       "aiEnriched": true,
       "firstSeen": "2026-12-24",
       "similar": 0
@@ -70,7 +70,7 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "C4AT comments on GoGreen financing address equity, consumer protection, and energy efficiency access for disadvantaged communities in clean energy upgrades.",
+      "impact": "Stakeholder comments on GoGreen financing influence equity, access, and program structures for energy efficiency and building decarbonization upgrades.",
       "aiEnriched": true,
       "firstSeen": "2026-12-23",
       "similar": 0
@@ -87,7 +87,7 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "SoCalREN's comments on GoGreen financing directly influence regional energy efficiency programs, local government partnerships, and building decarbonization financing structures.",
+      "impact": "SoCalREN's input on GoGreen financing directly shapes regional energy efficiency program delivery, decarbonization, and equity initiatives.",
       "aiEnriched": true,
       "firstSeen": "2026-12-23",
       "similar": 0
@@ -104,7 +104,7 @@
       "topic": "Energy Efficiency",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "Stakeholder opening comments on GoGreen financing issues shape program reauthorization, directly impacting energy efficiency and building decarbonization funding mechanisms.",
+      "impact": "Stakeholder comments on GoGreen financing influence equity, access, and program structures for energy efficiency and building decarbonization upgrades.",
       "aiEnriched": true,
       "firstSeen": "2026-12-23",
       "similar": 4
@@ -172,7 +172,24 @@
       "topic": "DER / Rates",
       "dataType": "Qualitative",
       "relevance": "High",
-      "impact": "A petition to modify D.25-12-003 regarding Rule 16.4 could impact electric grid interconnection policies affecting distributed energy resources and decarbonization projects.",
+      "impact": "A petition to modify Decision 25-12-003 regarding electric rule 16.4 impacts interconnection policies relevant to building decarbonization and grid modernization.",
+      "aiEnriched": true,
+      "firstSeen": "2026-12-11",
+      "similar": 0
+    },
+    {
+      "source": "CPUC R.20-05-012",
+      "agency": "CPUC",
+      "docket": "R.20-05-012",
+      "type": "Filing",
+      "headline": "Motion for Expedited Consideration and Limited Interim Relief (Rule 11.1",
+      "filedBy": "Shawn Yashar",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=635727541",
+      "date": "2026-12-02",
+      "topic": "DER / Rates",
+      "dataType": "Qualitative",
+      "relevance": "High",
+      "impact": "Expedited interim relief requests in R.20-05-012 could quickly alter grid interconnection rules, affecting distributed energy resource deployment timelines.",
       "aiEnriched": true,
       "firstSeen": "2026-12-11",
       "similar": 0
@@ -261,26 +278,26 @@
       "aiEnriched": false,
       "firstSeen": "2026-10-30",
       "similar": 0
-    },
-    {
-      "source": "CPUC R.20-08-020",
-      "agency": "CPUC",
-      "docket": "R.20-08-020",
-      "type": "Filing",
-      "headline": "QUARTERLY DISADVANTAGED COMMUNITIES GREEN TARIFF REPORT FOR THIRD QUARTER 2026.",
-      "filedBy": "San Jose Clean Energy",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=626716624",
-      "date": "2026-10-28",
-      "topic": "DER / Rates",
-      "dataType": "Qualitative",
-      "relevance": "High",
-      "impact": "Monitors clean energy access in vulnerable areas, directly impacting equity and community-level renewable deployment strategies for clients.",
-      "aiEnriched": true,
-      "firstSeen": "2026-10-28",
-      "similar": 0
     }
   ],
   "quantitative": [
+    {
+      "source": "CPUC R.25-06-019",
+      "agency": "CPUC",
+      "docket": "R.25-06-019",
+      "type": "Decision",
+      "headline": "Proposed Decision Denying Compensation to the Nature Conservancy for Contribution to Decision (D.) 26-02-057. Opening Comments, which shall not exceed 15 pages, are due on January 20, 2026. Reply Comments, which shall not exceed 5 pages, are due 5 days after the last day for filing Opening Comments.",
+      "filedBy": "ALJ/RIZZO/CPUC,ALJ/FITCH/CPUC",
+      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=638288391",
+      "date": "2026-12-31",
+      "topic": "Resource Adequacy / Planning",
+      "dataType": "Quantitative",
+      "relevance": "Medium",
+      "impact": "Resource Adequacy / Planning decision from CPUC. Contains figures/deadlines — capture the numbers. Flagged medium client relevance; confirm against the docket and add Director-facing framing.",
+      "aiEnriched": false,
+      "firstSeen": "2027-01-01",
+      "similar": 0
+    },
     {
       "source": "CPUC R.19-01-011",
       "agency": "CPUC",
@@ -293,7 +310,7 @@
       "topic": "Building Decarbonization",
       "dataType": "Quantitative",
       "relevance": "High",
-      "impact": "Shapes long-term building decarbonization strategies and sets comment deadlines, directly impacting our clients' clean energy and efficiency initiatives.",
+      "impact": "Sets California's building decarbonization roadmap and rules, directly impacting our efficiency and electrification programs and client compliance strategies.",
       "aiEnriched": true,
       "firstSeen": "2026-12-29",
       "similar": 0
@@ -327,7 +344,7 @@
       "topic": "Demand Flexibility",
       "dataType": "Quantitative",
       "relevance": "Low",
-      "impact": "Procedural intervenor compensation matter for small business advocacy; minimal direct impact on TEC's core technical and programmatic priorities.",
+      "impact": "Involves administrative intervenor compensation rather than substantive policy changes affecting TEC's core programmatic focus.",
       "aiEnriched": true,
       "firstSeen": "2026-12-08",
       "similar": 0
@@ -343,8 +360,8 @@
       "date": "2026-12-03",
       "topic": "Building Decarbonization",
       "dataType": "Quantitative",
-      "relevance": "Low",
-      "impact": "Extends the proceeding timeline to March 2027, maintaining regulatory continuity for building decarbonization and equity discussions.",
+      "relevance": "Medium",
+      "impact": "Extends proceeding timeline until March 2027, maintaining active regulatory venue for building decarbonization and equity issues.",
       "aiEnriched": true,
       "firstSeen": "2026-12-15",
       "similar": 0
@@ -395,7 +412,7 @@
       "topic": "DER / Rates",
       "dataType": "Quantitative",
       "relevance": "Medium",
-      "impact": "The proposed decision to close R.20-05-012 sets the procedural schedule for winding down this critical grid infrastructure and interconnection rulemaking.",
+      "impact": "The proposed decision to close R.20-05-012 sets the procedural schedule for winding down this key grid modernization docket.",
       "aiEnriched": true,
       "firstSeen": "2026-08-14",
       "similar": 0
@@ -518,24 +535,7 @@
       "aiEnriched": true,
       "filedBy": "SAN DIEGO GAS & ELECTRIC COMPANY",
       "similar": 0
-    },
-    {
-      "source": "CPUC R.23-10-011",
-      "agency": "CPUC",
-      "docket": "R.23-10-011",
-      "type": "Decision",
-      "headline": "Proposed Decision Granting Compensation to The Protect Our Communities Foundation for Contribution to Decisions (D.) 24-12-003 And D.25-06-048. Opening Comments, which shall not exceed 15 pages, are due on June 28, 2026. Reply Comments, which shall not exceed 5 pages, are due 5 days after the last day for filing Opening Comments",
-      "url": "https://docs.cpuc.ca.gov/SearchRes.aspx?DocFormat=ALL&DocID=608276968",
-      "date": "2026-06-08",
-      "topic": "Resource Adequacy / Planning",
-      "dataType": "Quantitative",
-      "relevance": "Low",
-      "impact": "Deals with procedural intervenor compensation matters rather than substantive energy efficiency, decarbonization, or grid policies.",
-      "firstSeen": "2026-07-04",
-      "aiEnriched": true,
-      "filedBy": "ALJ/CHIV/CPUC",
-      "similar": 0
     }
   ],
-  "narrative": "In the Energy Efficiency proceeding (R.25-04-010), stakeholder engagement has centered on GoGreen Financing reauthorization, featuring opening comments from the Southern California Regional Energy Network, U.S. Green Building Council California, and the Center for Accessible Technology, alongside SoCalGas’s D.23-02-002 compliance filing and Southern California Edison’s 2025 annual report amendments. Additionally, the California Coalition for Community Investment secured party status. \n\nFor Building Decarbonization (R.19-01-011), a proposed decision on the Building Decarbonization Action Plan and Phase 4 issues was issued, setting opening comments due January 18, 2026, and reply comments five days later, while the statutory deadline was extended to March 31, 2027. \n\nIn Demand Flexibility (R.22-07-005), a proposed decision addresses intervenor compensation. \n\nClient attention is required for the upcoming January 18 building decarbonization comments and tracking the GoGreen financing reauthorization within the energy efficiency portfolio."
+  "narrative": "The Energy Efficiency proceeding (R.25-04-010) is active, centered on GoGreen Financing reauthorization and equity issues. Parties including the Center for Accessible Technology, SoCalREN, U.S. Green Building Council California, and the California Coalition for Community Investment filed comments and party status motions, alongside SoCalGas compliance filings and SCE program report amendments. \n\nIn Building Decarbonization (R.19-01-011), a proposed decision on a Building Decarbonization Action Plan and Phase 4 issues was issued, with 15-page opening comments due January 18, 2026, and 5-page reply comments due five days later. The proceeding's statutory deadline was extended to March 31, 2027. \n\nResource Adequacy (R.25-06-019) developments include a proposed decision denying Nature Conservancy compensation, with January 20, 2026 opening comments (15-page limit) and replies due in five days, alongside a ruling on D.26-02-057 procurement allocations. Finally, DER/Rates (R.20-05-012) saw a petition and motion for expedited relief regarding Rule 16.4. Client attention should focus on the GoGreen financing feedback and upcoming building decarbonization deadlines."
 }
