@@ -1,23 +1,23 @@
 {
-  "lastRun": "2027-01-01T21:10:46.222Z",
+  "lastRun": "2027-01-02T02:27:46.372Z",
   "sources": {
     "cpuc": {
-      "lastRun": "2027-01-01T21:10:46.222Z",
+      "lastRun": "2027-01-02T02:27:46.372Z",
       "status": "ok",
       "count": 56
     },
     "cec": {
-      "lastRun": "2027-01-01T21:10:46.222Z",
+      "lastRun": "2027-01-02T02:27:46.372Z",
       "status": "ok",
       "count": 4
     },
     "carb": {
-      "lastRun": "2027-01-01T21:10:46.222Z",
+      "lastRun": "2027-01-02T02:27:46.372Z",
       "status": "ok",
       "count": 0
     },
     "legiscan": {
-      "lastRun": "2027-01-01T21:10:46.222Z",
+      "lastRun": "2027-01-02T02:27:46.372Z",
       "status": "ok",
       "count": 8
     }
